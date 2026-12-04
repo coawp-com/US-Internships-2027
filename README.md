@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**5,261 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**5,254 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -12,9 +12,9 @@ If this list helps, star it so you can find it again and other students can find
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,183 | 130 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,718 | 152 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,360 | 168 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 511 | 63 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,717 | 152 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,357 | 168 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 508 | 62 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 348 | 38 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,623 of 5,261</sub>
+<sub>The newest 2,623 of 5,254</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -559,7 +559,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Developer Relationship Management – DRIVE Automotive, Intern | Santa Clara, CA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/bcbd5e55-4a97-405f-8bb3-7a1ab1302885?from=github-us-all) |
 | ↳ | Hardware Applications Engineering – Physical AI, Intern | Santa Clara, CA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/a352f047-d0cc-4b8a-ac13-a60f36bf1a6f?from=github-us-all) |
 | ↳ | Retail Intelligence Marketing, Intern | Santa Clara, CA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/183c2a41-74dd-4f7d-b928-6313af5b70dc?from=github-us-all) |
-| **Otis** | Financial Reporting, Intern | Farmington, CT<br><sub>Hybrid</sub> | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/05d06602-807d-428e-859a-3ae102c92229?from=github-us-all) |
 | **Parsons** | Roadway Engineering, Intern | Miami, FL | — | Nov 29 | [Apply ↗](https://coawp.com/go/6ec89626-6203-412d-97e3-cea66784efa0?from=github-us-all) |
 | **PCL Construction** | Safety, Intern | Orlando, FL | 4 months | Nov 29 | [Apply ↗](https://coawp.com/go/0e85ade0-bef4-41dc-8289-8ecffc28c726?from=github-us-all) |
 | **Philips** | Advanced Manufacturing Engineer, Co-op | Plymouth, MN | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/84738522-d088-4ffb-8708-5b8bcdc8f39a?from=github-us-all) |
@@ -964,7 +963,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Cintas** | First Aid and Safety, Intern | Albuquerque, NM | — | Nov 21 | [Apply ↗](https://coawp.com/go/15a1cab6-90cb-469a-b2fd-9577d68f8d9b?from=github-us-all) |
 | ↳ | First Aid and Safety, Intern | Phoenix, AZ | — | Nov 21 | [Apply ↗](https://coawp.com/go/011c9621-0b56-4a2a-ac5b-62a58ee6cbd1?from=github-us-all) |
 | ↳ | Intern | Maywood, IL | — | Nov 21 | [Apply ↗](https://coawp.com/go/69816b4c-14e4-40cd-aa1b-58a69a372aa3?from=github-us-all) |
-| ↳ | Intern | York, PA | — | Nov 21 | [Apply ↗](https://coawp.com/go/fa0bdf4d-5c7a-46cf-a118-225c65f746a3?from=github-us-all) |
 | **HPE** | Masters Tech – Customer Experience, Intern | Spring, TX | — | Nov 21 | [Apply ↗](https://coawp.com/go/b80d7544-75f0-425e-bcac-e71790642f73?from=github-us-all) |
 | ↳ | Networking & Cybersecurity, Intern | San Jose, CA | — | Nov 21 | [Apply ↗](https://coawp.com/go/722461c1-f260-4a7b-bb2c-a5c2576a22a0?from=github-us-all) |
 | ↳ | Networking & Cybersecurity, Intern | Westford, MA | — | Nov 21 | [Apply ↗](https://coawp.com/go/293256de-38f2-49ef-a311-ad9e8ef7919e?from=github-us-all) |
@@ -2650,8 +2648,10 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Digital Circuit Design, Intern | Santa Clara, CA | — | Oct 29 | [Apply ↗](https://coawp.com/go/64b93f44-4f6a-4fe5-85fc-a35db8793d33?from=github-us-all) |
 | ↳ | Enterprise Platform Technical Marketing Engineer, Intern | Santa Clara, CA | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/f5889cdd-663e-4887-accb-a2c6dd683ba3?from=github-us-all) |
 | ↳ | Hardware ASIC Design, Intern | Santa Clara, CA | 3 months | Oct 29 | [Apply ↗](https://coawp.com/go/11777d0f-47e3-4789-b881-451f9797054a?from=github-us-all) |
+| ↳ | Hardware Design for Test (DFT), Intern | Santa Clara, CA | 3 months | Oct 29 | [Apply ↗](https://coawp.com/go/f5462d0e-a751-4dd5-9053-0e29f9a4f18f?from=github-us-all) |
+| ↳ | Hardware Engineering, Intern | Santa Clara, CA | 3 months | Oct 29 | [Apply ↗](https://coawp.com/go/a7bee8d3-4daf-42f2-8061-3ea1ad718f06?from=github-us-all) |
 
-**[View 2,638 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 2,631 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
