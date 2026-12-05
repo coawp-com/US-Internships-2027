@@ -11,9 +11,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,010 | 128 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,010 | 129 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,518 | 163 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,050 | 152 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,050 | 158 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 429 | 58 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 232 | 37 |
 
@@ -27,9 +27,17 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Cintas** | Intern | Grimes, IA | — | Dec 4 | [Apply ↗](https://coawp.com/go/abb6ded6-fe24-4beb-bc4c-80c95df6e108?from=github-us-all) |
+| **Cintas** | First Aid & Safety, Intern | Jessup, MD | — | Dec 4 | [Apply ↗](https://coawp.com/go/7f5303a7-c4b8-46a4-b70d-75fbc97cf7f4?from=github-us-all) |
+| ↳ | First Aid and Safety, Intern | Ohio | — | Dec 4 | [Apply ↗](https://coawp.com/go/35938820-44af-4b63-af57-088ca7de7016?from=github-us-all) |
+| ↳ | Intern | Grimes, IA | — | Dec 4 | [Apply ↗](https://coawp.com/go/abb6ded6-fe24-4beb-bc4c-80c95df6e108?from=github-us-all) |
 | ↳ | Intern | Omaha, NE | — | Dec 4 | [Apply ↗](https://coawp.com/go/b528ee67-8808-4d44-a428-f730182f8fae?from=github-us-all) |
 | ↳ | Intern | Wichita, KS | — | Dec 4 | [Apply ↗](https://coawp.com/go/f22427bc-43b3-4f86-a9e3-6cb194f65f6d?from=github-us-all) |
+| ↳ | Intern | Chantilly, VA | — | Dec 4 | [Apply ↗](https://coawp.com/go/894a7d12-acf8-4f26-9b32-9728236c6348?from=github-us-all) |
+| ↳ | Intern | Windsor, CT | — | Dec 4 | [Apply ↗](https://coawp.com/go/d428569d-878e-42e3-84ab-432975a69be2?from=github-us-all) |
+| ↳ | Intern | Menomonee Falls, WI | — | Dec 4 | [Apply ↗](https://coawp.com/go/a41535f0-3777-48d6-8e0f-7591d90ea02a?from=github-us-all) |
+| ↳ | Intern | Alden, NY | — | Dec 4 | [Apply ↗](https://coawp.com/go/3f332431-0eff-4705-b355-1668a6c878a0?from=github-us-all) |
+| ↳ | IT – Security, Governance, Risk & Compliance, Intern | Mason, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/f8347652-c7fc-47fe-91b9-20cfe7a0fe52?from=github-us-all) |
+| ↳ | Sales, Intern | San Antonio, TX | — | Dec 4 | [Apply ↗](https://coawp.com/go/93e7825e-71e8-4a1c-b6f0-261794717f42?from=github-us-all) |
 | **AECOM** | Civil Engineering, Intern | New Orleans, LA<br><sub>Hybrid</sub> | — | Dec 4 | [Apply ↗](https://coawp.com/go/a370a315-1157-4e70-aef8-f0537c700243?from=github-us-all) |
 | **Nabors** | Forward Deployed Engineering, Intern | Houston, TX | — | Dec 4 | [Apply ↗](https://coawp.com/go/49ed6622-159d-4322-8c22-7bb983b334f0?from=github-us-all) |
 | **WSP** | Construction Engineering, Intern | West Palm Beach, FL | Summer 2027<br><sub>3 months</sub> | Dec 4 | [Apply ↗](https://coawp.com/go/9a2e9944-0975-4c8b-af3b-23a697be2d38?from=github-us-all) |
@@ -73,7 +81,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Intern | Branford, CT | — | Dec 3 | [Apply ↗](https://coawp.com/go/71ecdbba-9b0f-4470-8d89-7df7148200d6?from=github-us-all) |
 | ↳ | Intern | Minneapolis, MN | — | Dec 3 | [Apply ↗](https://coawp.com/go/7c3c01f1-8f54-4519-91f6-75e0c87ea7bc?from=github-us-all) |
 | ↳ | Intern | Ontario, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/620dee6f-89b4-4475-980a-29b6ac0745c6?from=github-us-all) |
-| ↳ | Intern | Menomonee Falls, WI | — | Dec 3 | [Apply ↗](https://coawp.com/go/b26a0244-0c32-4389-a574-98e1153dd38e?from=github-us-all) |
 | ↳ | Intern | Evansville, IN | — | Dec 3 | [Apply ↗](https://coawp.com/go/696a3d7b-0dad-4938-af51-1bc470a0b8ae?from=github-us-all) |
 | ↳ | Intern | Yonkers, NY | — | Dec 3 | [Apply ↗](https://coawp.com/go/3f34e2a6-3099-4677-9018-52ef23049374?from=github-us-all) |
 | ↳ | Intern | Chester, VA | — | Dec 3 | [Apply ↗](https://coawp.com/go/20081d75-5e9b-4c6e-83ea-dd690c1b179a?from=github-us-all) |
@@ -1812,13 +1819,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Inside Sales, Intern | San Antonio, TX | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/f4d9edc7-e73c-4253-8fb4-588308a6c87a?from=github-us-all) |
 | ↳ | Supply Chain, Intern | Charlotte, NC | — | Nov 5 | [Apply ↗](https://coawp.com/go/26019f91-cca4-42d8-97ad-c5b158486883?from=github-us-all) |
 | ↳ | Systems Engineering, Intern | Athens, GA | — | Nov 5 | [Apply ↗](https://coawp.com/go/4c6fbc38-7454-43f8-bbd4-565c10c95d31?from=github-us-all) |
-| **Cintas** | First Aid & Safety, Intern | Jessup, MD | — | Nov 5 | [Apply ↗](https://coawp.com/go/7f5303a7-c4b8-46a4-b70d-75fbc97cf7f4?from=github-us-all) |
-| ↳ | First Aid and Safety, Intern | Ohio | — | Nov 5 | [Apply ↗](https://coawp.com/go/35938820-44af-4b63-af57-088ca7de7016?from=github-us-all) |
-| ↳ | Intern | Chantilly, VA | — | Nov 5 | [Apply ↗](https://coawp.com/go/894a7d12-acf8-4f26-9b32-9728236c6348?from=github-us-all) |
-| ↳ | Intern | Windsor, CT | — | Nov 5 | [Apply ↗](https://coawp.com/go/d428569d-878e-42e3-84ab-432975a69be2?from=github-us-all) |
-| ↳ | Intern | Alden, NY | — | Nov 5 | [Apply ↗](https://coawp.com/go/3f332431-0eff-4705-b355-1668a6c878a0?from=github-us-all) |
-| ↳ | IT – Security, Governance, Risk & Compliance, Intern | Mason, OH | — | Nov 5 | [Apply ↗](https://coawp.com/go/f8347652-c7fc-47fe-91b9-20cfe7a0fe52?from=github-us-all) |
-| ↳ | Sales, Intern | San Antonio, TX | — | Nov 5 | [Apply ↗](https://coawp.com/go/93e7825e-71e8-4a1c-b6f0-261794717f42?from=github-us-all) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Firmware Engineer, Co-op | Indianapolis, IN | 5 or 6 months | Nov 5 | [Apply ↗](https://coawp.com/go/5bac0004-4485-43c6-92ec-5ba96d0c1701?from=github-us-all) |
 | **DataRobot** | Software Design Engineer, Intern | Boston, MA<br>Seattle, WA<br><sub>+2 more</sub> | 6 months | Nov 5 | [Apply ↗](https://coawp.com/go/0ecae52b-8492-432e-904a-9c8b90132107?from=github-us-all) |
 | **FactSet** | Client Solutions, Intern | Boston, MA | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/42f4102e-b29c-4877-bc53-9057ce5ca418?from=github-us-all) |
