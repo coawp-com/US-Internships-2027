@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**4,347 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**4,344 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -11,9 +11,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,010 | 129 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,008 | 128 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,518 | 163 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,050 | 158 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,049 | 158 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 429 | 58 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 232 | 37 |
 
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,609 of 4,347</sub>
+<sub>The newest 2,609 of 4,344</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -577,7 +577,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **PCL Construction** | Safety, Intern | Orlando, FL | 4 months | Nov 29 | [Apply ↗](https://coawp.com/go/0e85ade0-bef4-41dc-8289-8ecffc28c726?from=github-us-all) |
 | **Protiviti** | Internal Audit and Financial Advisory, Intern | Dallas, TX<br><sub>Hybrid</sub> | — | Nov 29 | [Apply ↗](https://coawp.com/go/ac1f97d8-19f0-4f09-923d-b1b487b8d588?from=github-us-all) |
 | **Rockwell Automation** | Mechanical Design Engineer, Intern | East Setauket, NY | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/cd2874f3-fc60-4b9a-b04f-6016e97b4dea?from=github-us-all) |
-| **ROCKWOOL** | Graphic Design Specialist, Intern | United States | — | Nov 29 | [Apply ↗](https://coawp.com/go/4d13fb10-469e-4474-abd7-9802aa2f98e4?from=github-us-all) |
 | **RTX (Pratt & Whitney, Collins)** | Mechanical Engineer, Intern | Texas | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/63965725-ccd6-41ff-909d-fff55417fc81?from=github-us-all) |
 | ↳ | Software Development, Intern | Tewksbury, MA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/5ba2dcc7-11f9-4f13-9d60-a46d66af241c?from=github-us-all) |
 | ↳ | Software Engineering, Intern | El Segundo, CA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/b44045be-4ba3-4673-8d0a-630ad398e47a?from=github-us-all) |
@@ -1629,7 +1628,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Design, Intern | Washington<br><sub>Hybrid</sub> | 3 months | Nov 9 | [Apply ↗](https://coawp.com/go/641b3892-179f-436f-ae9d-b6cfda198e54?from=github-us-all) |
 | **Parsons** | Architecture, Intern | San Antonio, TX | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/46b4a92c-aff8-429e-aa17-418ef65e56f3?from=github-us-all) |
 | ↳ | Transportation Engineering, Co-op | Akron, OH | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/0fbf95be-7878-463e-9e6f-60442ad76b3d?from=github-us-all) |
-| **ROCKWOOL** | Marketing, Intern | Houston, TX | Winter 2027<br><sub>12 or 18 months</sub> | Nov 9 | [Apply ↗](https://coawp.com/go/707f7ef3-bc81-454b-b2d1-384ad271b92b?from=github-us-all) |
 | **Trimble** | Software Engineering, Intern | Knoxville, TN | — | Nov 9 | [Apply ↗](https://coawp.com/go/826a814b-ba1f-49c5-be64-3b11993ca666?from=github-us-all) |
 | **Westinghouse Electric** | Compliance, Intern | Cranberry Township, PA | — | Nov 9 | [Apply ↗](https://coawp.com/go/3edcca39-8c85-4006-b04f-1b4c0da0c2e8?from=github-us-all) |
 | **Epic Games** | AI Programmer, Intern | Cary, NC | — | Nov 9 | [Apply ↗](https://coawp.com/go/e13476b8-e913-43cd-ab8b-4eed2f83e115?from=github-us-all) |
@@ -1897,7 +1895,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Software Engineer, Intern | San Jose, CA<br>Chicago, IL<br><sub>+3 more</sub> | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/4c93ca95-98c9-4142-9843-6981d48cbcd3?from=github-us-all) |
 | **Protiviti** | Technology Consulting, Intern | Atlanta, GA<br><sub>Hybrid</sub> | — | Nov 4 | [Apply ↗](https://coawp.com/go/fe49f7a7-e0cf-49b5-b4a8-b2b044a80f5e?from=github-us-all) |
 | **Rockwell Automation** | Engineering – Independent Cart Technology, Intern | Chelmsford, MA<br>East Setauket, NY<br><sub>Hybrid</sub> | — | Nov 4 | [Apply ↗](https://coawp.com/go/32984436-d224-454e-8064-1faa052ca3ac?from=github-us-all) |
-| **ROCKWOOL** | Associate Product Management, Intern | Chicago, IL | 12 months | Nov 4 | [Apply ↗](https://coawp.com/go/bd4fc846-beb0-47d6-b847-ee9d5761cca8?from=github-us-all) |
 | **RTX (Pratt & Whitney, Collins)** | Quality Engineering, Intern | East Hartford, CT | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/9cf8c021-c1f9-420e-a3f8-283aa1331ef6?from=github-us-all) |
 | ↳ | Systems Engineering, Co-op | Richardson, TX | Spring 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/7425ea84-edbf-4184-8943-5d6a01d90a78?from=github-us-all) |
 | **Ryan** | Abandoned and Unclaimed Property Consulting, Intern | Boston, MA | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/c646edb6-bc27-43e2-8cd7-83dcf60b0191?from=github-us-all) |
@@ -2636,8 +2633,11 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Claims Program, Intern | Warren Township, NJ | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/01d37ca1-7126-430f-906d-8395847fac7d?from=github-us-all) |
 | ↳ | Design Engineering Program, Intern | Warren Township, NJ | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/52696a76-6703-4c9b-a81d-fd44b729b114?from=github-us-all) |
 | ↳ | Finance Program, Intern | Warren Township, NJ | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/109f3f9b-97f7-49cf-a01e-760a0e740b2e?from=github-us-all) |
+| ↳ | Technology Program, Intern | Warren Township, NJ | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/8f418498-b762-44e1-a8c1-9fe668b2193b?from=github-us-all) |
+| ↳ | Underwriter Program, Intern | Warren Township, NJ<br>Miami, FL<br><sub>+1 more</sub> | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/9c4ec9dc-9a67-4b1a-a2b1-259c23ccae1f?from=github-us-all) |
+| **HUB International** | HUB International Internship Program Summer 2027 | Puerto Rico | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/6b83caf2-138c-4266-8421-b65184f3dc24?from=github-us-all) |
 
-**[View 1,738 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 1,735 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
