@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**4,377 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**4,374 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -12,8 +12,8 @@ If this list helps, star it so you can find it again and other students can find
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,026 | 129 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,527 | 164 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,053 | 150 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,525 | 164 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,052 | 150 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 431 | 58 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 232 | 37 |
 
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,607 of 4,377</sub>
+<sub>The newest 2,606 of 4,374</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -2123,7 +2123,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Kiewit** | Structural Design, Intern | Lenexa, KS | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/ee69a058-c68d-40b7-9db0-d671f4c8d3e6?from=github-us-all) |
 | **WSP** | Electrical Engineering, Intern | Milwaukee, WI | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/d700e030-e371-41a8-8fc9-3a6ec7c325d5?from=github-us-all) |
 | ↳ | Civil Engineering, Intern | Charlotte, NC | Summer 2027<br><sub>3 months</sub> | Oct 30 | [Apply ↗](https://coawp.com/go/ecb145a5-c78b-43c3-9b90-aef3e644d51d?from=github-us-all) |
-| **AECOM** | Aviation Planning, Intern | Philadelphia, PA | Winter 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/cf7d0800-66b0-4909-a356-a44795791b64?from=github-us-all) |
 | **Waymo** | PhD Research Scientist, Intern | Mountain View, CA | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/3ed5bc8a-9718-42cd-9b26-9dfd93d6f327?from=github-us-all) |
 | **Cummins** | Mfg – Housing Fabrication Welding and Machining, Student | Fletcher, NC<br><sub>Hybrid</sub> | — | Oct 30 | [Apply ↗](https://coawp.com/go/b6505a47-8c61-4667-a655-e6180142855c?from=github-us-all) |
 | ↳ | Mfg – Housing Fabrication Welding and Machining, Student | Fletcher, NC<br><sub>Hybrid</sub> | — | Oct 30 | [Apply ↗](https://coawp.com/go/8c0e8d58-5d69-44d3-b444-ce1d9e2f72ea?from=github-us-all) |
@@ -2635,7 +2634,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Structural Engineering – Buildings, Intern | Houston, TX | Summer 2027 | Oct 21 | [Apply ↗](https://coawp.com/go/35527ddb-c02a-4274-915c-5a31d6819761?from=github-us-all) |
 | ↳ | Process Mechanical Engineering – Water, Intern | Phoenix, AZ | Summer 2027 | Oct 21 | [Apply ↗](https://coawp.com/go/5a49967c-53b7-48bb-8eb0-f0fa37060a80?from=github-us-all) |
 
-**[View 1,770 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 1,768 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
