@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**4,223 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**4,222 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 994 | 127 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,462 | 158 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,029 | 155 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,028 | 155 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 408 | 56 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 228 | 36 |
 
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,607 of 4,223</sub>
+<sub>The newest 2,607 of 4,222</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1651,8 +1651,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Manufacturing Engineering Ops, Co-op | Florida | Spring, Summer 2027<br><sub>8 months</sub> | Nov 8 | [Apply ↗](https://coawp.com/go/da70c289-e5e4-4d9a-8fc4-b4cd43e1c5d9?from=github-us-all) |
 | ↳ | Systems Engineering, Intern | Iowa | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/f279e6cc-7ad0-4f65-9413-850ab07052d0?from=github-us-all) |
 | **Ryan** | Application Development, Intern | Burlington, NC | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/b094d44d-9ef4-43e3-bd1f-a65a73c3d88a?from=github-us-all) |
-| **S&P Global** | Commercial Strategy, Intern | New York City, NY | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/1bc42ac6-3d11-46a9-9ecb-4b2c6842f4df?from=github-us-all) |
-| ↳ | WSO Specialized Account Services, Intern | Dallas, TX | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/381f5b99-3140-4443-8a10-7746618d3c55?from=github-us-all) |
+| **S&P Global** | WSO Specialized Account Services, Intern | Dallas, TX | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/381f5b99-3140-4443-8a10-7746618d3c55?from=github-us-all) |
 | **Schweitzer Engineering Laboratories** | Application Engineering, Intern | Jackson, MS<br>Columbus, GA | — | Nov 8 | [Apply ↗](https://coawp.com/go/3a16d79c-449c-46ac-984d-fdefe2d76637?from=github-us-all) |
 | ↳ | Engineering, Intern | Pullman, WA | — | Nov 8 | [Apply ↗](https://coawp.com/go/e12e48f9-ab78-4f57-884d-a5ef4fac3604?from=github-us-all) |
 | **Trimble** | PX Compliance, Intern | Westminster, CO | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/c7c82894-44e5-4a6f-a351-719a13907101?from=github-us-all) |
@@ -2634,8 +2633,9 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Egis Canada** | Civil Engineering, Intern | Round Rock, TX<br><sub>Hybrid</sub> | — | Oct 19 | [Apply ↗](https://coawp.com/go/e066231f-9eda-429e-b6d6-03ff3e680adf?from=github-us-all) |
 | **WSP** | Civil Engineering, Intern | San Francisco, CA | Summer 2027 | Oct 19 | [Apply ↗](https://coawp.com/go/76e1613c-5c7d-460b-88ac-6c66edf8a4df?from=github-us-all) |
 | **Braze** | Software Engineering, Intern | New York City, NY | — | Oct 19 | [Apply ↗](https://coawp.com/go/9f9f7764-6e8b-48d6-b752-73f8198cef89?from=github-us-all) |
+| **Waymo** | Research – VLM Harnesses for AV Planning, Intern | Mountain View, CA | Summer 2027 | Oct 19 | [Apply ↗](https://coawp.com/go/6740d164-708c-4d43-b67a-3570525eb4e5?from=github-us-all) |
 
-**[View 1,616 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 1,615 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
