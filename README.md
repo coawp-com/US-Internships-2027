@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**3,180 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**3,179 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 719 | 93 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,168 | 125 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,167 | 125 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 790 | 129 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 260 | 41 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 165 | 27 |
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,607 of 3,180</sub>
+<sub>The newest 2,607 of 3,179</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1103,7 +1103,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Nabors** | Finance, Intern | Houston, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/a95ea916-ffb0-4c23-aff2-a14862eb6623?from=github-us-all) |
 | ↳ | Civil/​Structural Engineering, Intern | Houston, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/f332b035-20b0-4b47-baa7-7ab86cc778af?from=github-us-all) |
 | ↳ | RigLINE, Intern | Houston, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/263c90ed-9b9c-4e35-8d68-b5558f8b8255?from=github-us-all) |
-| **Microsoft** | Electrical Engineering PhD, Intern | Redmond, WA | — | Nov 13 | [Apply ↗](https://coawp.com/go/8e685dda-bc05-4a0b-bb94-d2c678ef081b?from=github-us-all) |
 | **Texas Instruments** | Analog Design Eng – High-Speed/​RF/​mm-Wave, Intern | Dallas, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/81ef80fd-c690-4851-9922-d9681b00634c?from=github-us-all) |
 | ↳ | Analog Design Eng – GaN Device, Intern | Santa Clara, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/065cc9c1-da84-49ba-b524-5851b878f611?from=github-us-all) |
 | ↳ | Analog Design Eng – Power, Intern | Dallas, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/ec784ed1-4eb4-49df-947f-a35fe4104f07?from=github-us-all) |
@@ -2634,8 +2633,9 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Engineering – Government Technologies, Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/ac4adaab-dcad-4e4d-9e6f-07c222a452d6?from=github-us-all) |
 | ↳ | Finance & Accounting, Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/2b431788-02f6-4ddf-9ae2-e5bf20745322?from=github-us-all) |
 | ↳ | Hardware Engineering – CPU, GPU, SoC, DV, Intern | San Diego, CA<br>Austin, TX<br><sub>+3 more</sub> | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/182e5dee-e6d7-42f9-8c96-59a3fa5ca032?from=github-us-all) |
+| ↳ | Information Technology (IT), Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/4c887546-d288-4862-b890-a2b92f2e0449?from=github-us-all) |
 
-**[View 573 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 572 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
