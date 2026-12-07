@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**2,992 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**2,990 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -12,9 +12,9 @@ If this list helps, star it so you can find it again and other students can find
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 659 | 70 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,130 | 107 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,129 | 107 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 733 | 99 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 235 | 20 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 234 | 19 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 160 | 21 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,606 of 2,992</sub>
+<sub>The newest 2,606 of 2,990</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -328,7 +328,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **SharkNinja** | Applied AI & Analytics, Intern | Needham, MA | Summer 2027<br><sub>3 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/767c6338-2fec-4930-89fe-61e596a6d43e?from=github-us-all) |
 | **Microsoft** | Applied Scientist, Intern | Redmond, WA | — | Dec 1 | [Apply ↗](https://coawp.com/go/45a4747e-bc00-46d0-88ad-bbe8f8f79462?from=github-us-all) |
 | **Wayve** | MEGA, Intern | Sunnyvale, CA<br><sub>Remote</sub> | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/1a97f5c6-cff1-4dea-9a50-56030ab404a7?from=github-us-all) |
-| **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Los Angeles, CA | Summer 2028 | Dec 1 | [Apply ↗](https://coawp.com/go/204716f0-8409-4d72-9b8b-4cb916da804f?from=github-us-all) |
 | **Egis Canada** | Transportation, Intern | Indianapolis, IN | Winter 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/e4d1e541-613b-4c58-9ed6-0e0481f3aa0a?from=github-us-all) |
 | **WSP** | Electrical Engineering – Substation, Intern | Fort Worth, TX | Spring 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/cd2597f9-2a4b-4919-95ad-e8534aa24973?from=github-us-all) |
 | **Interactive Brokers** | Web Applications – Marketing, Intern | Greenwich, CT | — | Dec 1 | [Apply ↗](https://coawp.com/go/ae30c63a-89b7-4f82-b3b7-e2452e8b033b?from=github-us-all) |
@@ -1486,7 +1485,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **SharkNinja** | Product Integrity, Co-op | Needham, MA | Spring 2027<br><sub>6 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/2844946a-c671-4d48-81b4-01dfb7a0478e?from=github-us-all) |
 | **WSP** | Structural Engineering, Intern | New York City, NY<br>Valhalla, NY | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/3451df4f-cf5a-447e-8645-6f3c2a8ed8aa?from=github-us-all) |
 | ↳ | Emergency Management, Intern | Exton, PA | Summer 2027<br><sub>3 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/2dfd1477-905f-486c-bc43-9b588c747fb2?from=github-us-all) |
-| **Texas Instruments** | Digital Design Verification Engineering, Intern | Santa Clara, CA | — | Nov 4 | [Apply ↗](https://coawp.com/go/5dbbd360-0e55-4956-92c5-6e911fe3555c?from=github-us-all) |
 | **SharkNinja** | Mechanical Engineering – Wearable/​Biomedical Devices, Co-op | Needham, MA | Spring 2027<br><sub>6 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/7822d08b-6a27-490e-9007-181af2eaf8ab?from=github-us-all) |
 | **Microsoft** | Data Science PhD, Intern | Redmond, WA | — | Nov 4 | [Apply ↗](https://coawp.com/go/d51e3ed6-4e8b-406b-b000-c772d46ddafd?from=github-us-all) |
 | **Hologic** | Internal Audit, Intern | Marlborough, MA | — | Nov 4 | [Apply ↗](https://coawp.com/go/b84b745f-f65d-42bc-8eb0-327cc0b16e98?from=github-us-all) |
@@ -2633,8 +2631,10 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | **Lyft** | Data Science – Algorithms, Intern | New York City, NY | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/b5f9ead8-d25e-4fcb-a335-5f20cb8abc79?from=github-us-all) |
 | ↳ | Data Science – Algorithms, Intern | San Francisco, CA | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/d8fee8ff-a8d3-4ddc-8423-1d3fe7130db2?from=github-us-all) |
 | **Texas Instruments** | Brand Marketing, Intern | Dallas, TX | — | Sep 11 | [Apply ↗](https://coawp.com/go/3ba8f8fd-6fe9-43f7-9fdc-87bc6f755f4b?from=github-us-all) |
+| ↳ | Communications, Intern | Dallas, TX | — | Sep 11 | [Apply ↗](https://coawp.com/go/04a4f6df-432f-4a05-b2be-954639b0a0ee?from=github-us-all) |
+| **WSP** | Mechanical Engineering – Thermal Generation, Intern | Boise, ID | Summer 2027<br><sub>3 months</sub> | Sep 11 | [Apply ↗](https://coawp.com/go/abe30ac0-162a-4b4c-81c9-831ec52deb65?from=github-us-all) |
 
-**[View 386 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 384 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
