@@ -7,7 +7,7 @@
 If this list helps, star it so you can find it again and other students can find it too.
 
 > [!TIP]
-> Find yours faster on **[coawp.com](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning.
+> Find yours faster on **[coawp.com](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning. Or **[add coawp to Claude](https://coawp.com/claude?from=github-us-all)** and it can check for new roles that fit you every morning.
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,594 of 2,751</sub>
+<sub>The newest 2,593 of 2,751</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -2620,9 +2620,8 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Civil Engineering – Transportation, Co-op | Albany, NY | Spring, Summer 2027 | Sep 1 | [Apply ↗](https://coawp.com/go/a532a3e8-da8a-4a74-ab1c-b766b8df3a05?from=github-us-all) |
 | **Syngenta** | Crop Protection Field Development, Intern | Visalia, CA | — | Sep 1 | [Apply ↗](https://coawp.com/go/d2e5ccd5-71f0-422f-9d29-98a3607fb534?from=github-us-all) |
 | **WSP** | Civil Engineering, Intern | Brentwood, TN<br>Knoxville, TN | Summer 2027<br><sub>3 months</sub> | Sep 1 | [Apply ↗](https://coawp.com/go/b3bf9f08-b294-4666-8d2b-f125df557c72?from=github-us-all) |
-| **Syngenta** | Parent Seed, Intern | Slater, IA | — | Sep 1 | [Apply ↗](https://coawp.com/go/fd4217a3-21b6-4365-86c3-042370a457fa?from=github-us-all) |
 
-**[View 157 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 158 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
