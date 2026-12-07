@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**3,170 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**3,171 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 716 | 93 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,164 | 125 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 787 | 139 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 788 | 140 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 260 | 41 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 165 | 27 |
 
@@ -23,10 +23,11 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,606 of 3,170</sub>
+<sub>The newest 2,607 of 3,171</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Expeditors** | Senior, Intern | Piperton, TN | — | Dec 6 | [Apply ↗](https://coawp.com/go/23079886-142d-42b3-a949-61966f46e223?from=github-us-all) |
 | **Cintas** | First Aid and Safety, Intern | Tualatin, OR | — | Dec 5 | [Apply ↗](https://coawp.com/go/0e5e8187-42dd-4598-b4c4-3da52568264b?from=github-us-all) |
 | ↳ | Intern | Knoxville, TN | — | Dec 5 | [Apply ↗](https://coawp.com/go/9c8d40ab-cb54-481f-a252-bfa29fa4d37f?from=github-us-all) |
 | ↳ | Intern | Woburn, MA | — | Dec 5 | [Apply ↗](https://coawp.com/go/d43a0a0a-35ad-4bfb-a6a2-2aa56e80f357?from=github-us-all) |
