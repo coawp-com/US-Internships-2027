@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**2,994 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**2,992 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -11,9 +11,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 660 | 70 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 659 | 70 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,130 | 107 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 734 | 99 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 733 | 99 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 235 | 20 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 160 | 21 |
 
@@ -23,7 +23,7 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 
 ## All roles
 
-<sub>The newest 2,606 of 2,994</sub>
+<sub>The newest 2,606 of 2,992</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -380,8 +380,6 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | Substation Engineer, Intern | Lenexa, KS | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/0c3ccc8f-ef7b-4641-b62a-ad3dca0d46e2?from=github-us-all) |
 | **Leonardo DRS** | Embedded Software Engineer, Intern | Bridgeton, MO | — | Nov 30 | [Apply ↗](https://coawp.com/go/61b996c1-03f4-46a1-b9d3-ad8276d707f3?from=github-us-all) |
 | ↳ | Quality Engineer, Intern | Bridgeton, MO | — | Nov 30 | [Apply ↗](https://coawp.com/go/90d12da5-0a85-444b-be34-8a48d6fbd523?from=github-us-all) |
-| **Morningstar** | Design, Intern | Chicago, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/22f4bad3-7977-4bdd-8590-e1b084ed3534?from=github-us-all) |
-| ↳ | Sales, Intern | Chicago, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/5c66c4ff-890e-447a-8689-1c26db3ef078?from=github-us-all) |
 | **Nestlé Canada** | Legal 1L, Intern | Arlington, VA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/50a37836-01a7-48cf-8ce0-898276f88c6f?from=github-us-all) |
 | ↳ | Nutrition, Health and Wellness, Intern | Arlington, VA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/e45a1245-64b0-4125-b413-0bd050ed3edb?from=github-us-all) |
 | **Organon** | Chemistry Graduate, Intern | Pennsylvania | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/3b028070-11d9-4473-be3a-7745cd7ce9cc?from=github-us-all) |
@@ -2633,8 +2631,10 @@ Building something? Every role here is in [listings.json](listings.json), rewrit
 | ↳ | iCenter, Co-op | St. Louis, MO | Summer 2027<br><sub>7 months</sub> | Sep 11 | [Apply ↗](https://coawp.com/go/11b558b7-6813-4234-8035-8a38a53816e1?from=github-us-all) |
 | ↳ | Software Product Management, Intern | Austin, TX<br><sub>Hybrid</sub> | — | Sep 11 | [Apply ↗](https://coawp.com/go/acdde4c9-58f4-4a38-b3d2-8b039d2503dc?from=github-us-all) |
 | **Lyft** | Data Science – Algorithms, Intern | New York City, NY | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/b5f9ead8-d25e-4fcb-a335-5f20cb8abc79?from=github-us-all) |
+| ↳ | Data Science – Algorithms, Intern | San Francisco, CA | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/d8fee8ff-a8d3-4ddc-8423-1d3fe7130db2?from=github-us-all) |
+| **Texas Instruments** | Brand Marketing, Intern | Dallas, TX | — | Sep 11 | [Apply ↗](https://coawp.com/go/3ba8f8fd-6fe9-43f7-9fdc-87bc6f755f4b?from=github-us-all) |
 
-**[View 388 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 386 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
