@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**2,727 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**2,713 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Dallas, San Francisco, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,17 +13,17 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 628 | 68 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,071 | 120 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 605 | 95 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 212 | 18 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 625 | 68 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,068 | 120 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 598 | 95 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 211 | 18 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 155 | 20 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,095 of 2,727</sub>
+<sub>The newest 1,095 of 2,713</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -414,7 +414,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Summer Associate Program – Corporate Functions | New York City, NY | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/af2dcb89-ae4a-4584-aa24-7a8832c9c3db?from=github-us-all) |
 | **Waymo** | PhD – Generative Sensor Simulation, Intern | Mountain View, CA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/a8a61b4d-aed7-4f4a-9e8c-e41327a07c13?from=github-us-all) |
 | **Nabors** | Mechanical Engineering, Intern | Houston, TX | — | Nov 30 | [Apply ↗](https://coawp.com/go/61e66aa2-5400-475d-8b9b-851363f0a60d?from=github-us-all) |
-| **Kroll** | Real Estate Advisory, Intern | New York City, NY | — | Nov 30 | [Apply ↗](https://coawp.com/go/1eef0bb0-51b1-4a60-8578-05b156de291b?from=github-us-all) |
 | **Cummins** | Service, Student | Fresno, CA<br><sub>Hybrid</sub> | — | Nov 30 | [Apply ↗](https://coawp.com/go/58266b1e-e4c7-4ec7-8d73-b612d343ff69?from=github-us-all) |
 | **Bosch** | Digital Design – AI + Automation, Intern | Atlanta, GA | Summer 2027<br><sub>2 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/4ea7107c-8ef9-4656-92f1-42fabdd33070?from=github-us-all) |
 | **ContiTech** | EHS (Environmental Health & Safety), Co-op | Marysville, OH | — | Nov 30 | [Apply ↗](https://coawp.com/go/3ee710a4-d8bc-4e9b-aee2-f6787609b33b?from=github-us-all) |
@@ -675,8 +674,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **DNV** | Maritime, Intern | Houston, TX | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/b8688667-b25d-46aa-b137-6cf548861637?from=github-us-all) |
 | **WSP** | Water Resources Engineering, Intern | Redmond, WA<br>Portland, OR | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/69506ce8-df34-4cbc-96e6-3c66d6aab4f9?from=github-us-all) |
 | **AECOM** | Engineering, Intern | Colorado Springs, CO | — | Nov 23 | [Apply ↗](https://coawp.com/go/2883e3ec-7e0b-45d6-b1b3-77e8eb8ed306?from=github-us-all) |
-| **FloSports** | Video Production Editor /​ Shooter, Intern | Austin, TX | — | Nov 23 | [Apply ↗](https://coawp.com/go/b782f7ab-24ed-4ea2-8f90-5e786c83720e?from=github-us-all) |
-| ↳ | Social Media, Intern | Austin, TX | — | Nov 23 | [Apply ↗](https://coawp.com/go/34b59ee8-6b56-486a-931f-d55a66830e41?from=github-us-all) |
+| **FloSports** | Social Media, Intern | Austin, TX | — | Nov 23 | [Apply ↗](https://coawp.com/go/34b59ee8-6b56-486a-931f-d55a66830e41?from=github-us-all) |
 | **iCapital** | Investment Strategy, Intern | New York City, NY | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/8e7ad4fe-6513-4674-bb3f-dcc485bfdb03?from=github-us-all) |
 | **Cummins** | School to Work – Finance, Student | Columbus, IN<br><sub>Remote</sub> | — | Nov 23 | [Apply ↗](https://coawp.com/go/0ab82bb5-056c-457e-bdd4-f93e5074daf0?from=github-us-all) |
 | **JPMorgan Chase** | Applied AI – HR Summer Associate | New York City, NY | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/2a77eef9-46ba-4bb7-8c19-bc151dff5d91?from=github-us-all) |
@@ -976,7 +974,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Analysis Group** | Summer Analyst – Health Care, Intern | Boston, MA<br>Los Angeles, CA<br><sub>+1 more</sub> | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/0b5f1f88-4d35-4c74-a724-a4b6faafb7cb?from=github-us-all) |
 | **Acuity Brands** | Mechanical Engineer, Intern | Decatur, GA | — | Nov 15 | [Apply ↗](https://coawp.com/go/4a67d96c-2e60-4543-86ab-d26d972bb0db?from=github-us-all) |
 | **Cintas** | , Intern | Bedford, VA | — | Nov 15 | [Apply ↗](https://coawp.com/go/4f0cbda2-91ab-4993-a09d-d04cc1e7c0a2?from=github-us-all) |
-| ↳ | Global Supply Chain – Technology, Intern | Mason, OH | — | Nov 15 | [Apply ↗](https://coawp.com/go/873c751f-d3d7-46fe-a9a4-7d7a7bd793df?from=github-us-all) |
 | ↳ | Intern | Oklahoma City, OK | — | Nov 15 | [Apply ↗](https://coawp.com/go/6dcf9bac-8eec-4c54-89fc-e2ee80937990?from=github-us-all) |
 | ↳ | IT – SAP CRM, Intern | Mason, OH | — | Nov 15 | [Apply ↗](https://coawp.com/go/c4d179b1-197a-4152-8d9a-500473b5bcd0?from=github-us-all) |
 | ↳ | IT – SAP FICO, Intern | Mason, OH | — | Nov 15 | [Apply ↗](https://coawp.com/go/283bb997-c8d8-45fc-9f53-9662ff315f79?from=github-us-all) |
@@ -1024,7 +1021,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **PCL Construction** | Accounting, Intern | Denver, CO | 3 months | Nov 13 | [Apply ↗](https://coawp.com/go/80b5c585-88e9-414d-a817-d100abb0549d?from=github-us-all) |
 | ↳ | Estimating, Intern | Denver, CO | Summer 2027<br><sub>4 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/13f04080-f22f-4777-805c-9a3f392516ab?from=github-us-all) |
 | **Zurich Canada** | Investment Management, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/89fcda88-61e9-4452-9397-f3c483e79fa0?from=github-us-all) |
-| **WSP** | MEP Engineering, Intern | Los Angeles, CA<br>San Francisco, CA<br><sub>+3 more</sub> | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/e1c78647-e021-4d0c-b5c4-6517390ff6d2?from=github-us-all) |
 | **Addepar** | Product Analyst – Navigator, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/47cd73e1-3b71-4723-bc86-d911a3bdfbd5?from=github-us-all) |
 | **WSP** | Transportation Planning, Intern | Boston, MA<br>Portland, ME<br><sub>+2 more</sub> | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/01f72430-5f66-4427-a667-d45f2ff12a51?from=github-us-all) |
 | **Texas Instruments** | Product Engineering Failure Analysis, Intern | Dallas, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/f726172b-cd3e-4d2c-8630-da367edd28c0?from=github-us-all) |
@@ -1122,8 +1118,12 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Architectural, Intern | New York City, NY | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/d35f91b2-e1b8-4d42-bccb-1943b3b28cd4?from=github-us-all) |
 | **Linamar** | Engineering, Co-op | Livonia, MI | — | Nov 11 | [Apply ↗](https://coawp.com/go/0a4fdaa8-2755-4c1b-bde2-5fd643f79d4c?from=github-us-all) |
 | **Skyjack** | Engineering, Co-op | Livonia, MI | — | Nov 11 | [Apply ↗](https://coawp.com/go/96bcdece-49ca-4761-a016-a3563eb8f7a3?from=github-us-all) |
+| **Lightmatter** | Systems Engineering, Intern | Mountain View, CA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/5cfcbe7d-d649-49cb-8fa7-080926f506d8?from=github-us-all) |
+| ↳ | IT and Security, Intern | Boston, MA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/84ccfd8d-cb6e-47db-9b3c-1889c71d0897?from=github-us-all) |
+| **WSP** | Geotechnical Engineering, Intern | Elko, NV | Summer 2027<br><sub>3 months</sub> | Nov 11 | [Apply ↗](https://coawp.com/go/674f8109-696c-4bad-b137-d777b3853797?from=github-us-all) |
+| **UL Solutions** | Business Analyst – RC&S, Intern | Northbrook, IL<br>Chicago, IL | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/6396cc4f-1f89-4f0a-8c67-fbe36b8218bb?from=github-us-all) |
 
-**[View 1,632 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 1,618 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
