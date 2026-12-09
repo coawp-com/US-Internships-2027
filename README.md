@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 558 | 41 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,006 | 104 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 519 | 86 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 519 | 87 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 186 | 9 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 147 | 18 |
 
@@ -27,6 +27,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Cargill** | Corporate Strategy Associate, Intern | Wayzata, MN | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c292e177-50b7-4c00-b2ce-7721b31ff285?from=github-us-all) |
 | **Skydio** | Hardware Test and Reliability, Intern | San Mateo, CA<br><sub>Remote</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c2b82262-2019-4065-8a09-c81bad19ee57?from=github-us-all) |
 | **Renesas Electronics** | Equipment Maintenance Technician, Intern | Palm Bay, FL | — | Dec 8 | [Apply ↗](https://coawp.com/go/31b43616-3eac-48f5-b817-3e2266ab3d6d?from=github-us-all) |
 | **Bosch** | Quality Engineering, Co-op | Florence, KY | Spring 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/ae84280e-ed38-41a9-bfa6-86e2fd76073d?from=github-us-all) |
@@ -1126,7 +1127,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **WSP** | Electrical Engineering, Intern | New Jersey | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/9313e2e8-f43e-45d0-81f5-8b2069d4d221?from=github-us-all) |
 | **Skydio** | Middleware Software Engineer, Intern | San Mateo, CA<br><sub>Remote</sub> | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/3f6fb330-0f73-489b-af95-6887ed183b4b?from=github-us-all) |
 | **Tower Research Capital** | Finance, Intern | New York City, NY | — | Nov 10 | [Apply ↗](https://coawp.com/go/ebfa2a75-7114-44b9-aab6-d1edbabeb9a5?from=github-us-all) |
-| **SCOR** | Operations, Intern | Charlotte, NC | — | Nov 10 | [Apply ↗](https://coawp.com/go/c523cdd0-8d4d-4cf9-80b4-c4376882ebf0?from=github-us-all) |
 
 **[View 1,370 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
