@@ -2,9 +2,9 @@
 
 # US Internships 2027
 
-**2,647 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**2,643 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: New York City, Dallas, Houston, San Francisco and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: New York City, Dallas, Houston, Mountain View and San Francisco. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too.
 
@@ -13,9 +13,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 611 | 87 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,067 | 149 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 551 | 121 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 610 | 87 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,065 | 149 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 550 | 122 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 192 | 23 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 166 | 34 |
 
@@ -23,10 +23,11 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,094 of 2,647</sub>
+<sub>The newest 1,094 of 2,643</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Red Bull** | Marketeer Team Lead, Student | Wallingford, CT | — | Dec 9 | [Apply ↗](https://coawp.com/go/7b07ba7c-321d-4035-917f-bd483ece1c8a?from=github-us-all) |
 | **iCapital** | AI, Intern | New York City, NY | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/afdcb249-05ee-4054-9ccf-dcfa3f3aa200?from=github-us-all) |
 | **Carlisle Companies** | Building Energy Modeling and Building Science, Intern | Carlisle, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/83400e7b-7bbd-4abc-aaea-749fbe063250?from=github-us-all) |
 | **Nabors** | Performance Tools & Drilling Operations, Intern | Houston, TX | — | Dec 9 | [Apply ↗](https://coawp.com/go/df3b129c-b794-47ea-9091-ce52e91cfe08?from=github-us-all) |
@@ -76,8 +77,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Intern | Mobile, AL | — | Dec 8 | [Apply ↗](https://coawp.com/go/5e290526-72b7-4945-94b3-aee619db5429?from=github-us-all) |
 | ↳ | Intern | Coppell, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/2ba0a301-429b-4dea-80c8-73079945cfcc?from=github-us-all) |
 | ↳ | Intern | Phoenix, AZ | — | Dec 8 | [Apply ↗](https://coawp.com/go/4b462974-b2f8-4897-bc53-84e98795a416?from=github-us-all) |
-| ↳ | Intern | Bloomington, IL | — | Dec 8 | [Apply ↗](https://coawp.com/go/dbbbd2af-39ec-41dc-9a0d-f93032c0b597?from=github-us-all) |
 | ↳ | Intern | Bessemer, AL | — | Dec 8 | [Apply ↗](https://coawp.com/go/92bafdc1-fd1b-4510-97f8-8d1313cf2c2c?from=github-us-all) |
+| ↳ | Intern | Indianapolis, IN | — | Dec 8 | [Apply ↗](https://coawp.com/go/0415edce-2874-42d3-b90e-f66331eb0231?from=github-us-all) |
 | **Gerdau** | Accounting, Intern | Fort Smith, AR | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/79cef23a-6542-457c-9398-34830ab22b83?from=github-us-all) |
 | **Herc Rentals** | Logistics, Intern | Bonita Springs, FL | — | Dec 8 | [Apply ↗](https://coawp.com/go/8745df3b-6a1c-4d49-832a-7174c53cced3?from=github-us-all) |
 | **Hubbell** | Engineering, Co-op | Leeds, AL | — | Dec 8 | [Apply ↗](https://coawp.com/go/c8cdd257-8696-4f18-a9e7-45d5727853a8?from=github-us-all) |
@@ -522,7 +523,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Ericsson** | Software Engineering, Intern | Plano, TX | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/99853b30-3924-4c77-a296-6c2c70bca8d2?from=github-us-all) |
 | **Analysis Group** | Data Science, Intern | Boston, MA | — | Dec 2 | [Apply ↗](https://coawp.com/go/0f821a78-728b-4996-8569-9ecc8ee78d50?from=github-us-all) |
 | ↳ | Senior Data Science, Intern | Boston, MA | — | Dec 2 | [Apply ↗](https://coawp.com/go/06128dbd-9c9f-4eee-84a6-85eea0ca62c8?from=github-us-all) |
-| **Cook Medical** | Research and Development Engineering, Intern | Winston-Salem, NC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/ef55fd25-92d8-4aeb-a006-e64c265c88d9?from=github-us-all) |
 | **Howmet Aerospace** | Engineering, Intern | Hampton, VA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/0cfdb1ae-dee2-48d5-af8a-192471c49fea?from=github-us-all) |
 | **Airbnb** | Legal – Privacy, Intern | United States | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/2e242ade-f710-4f92-9c71-5ecd323c454e?from=github-us-all) |
 | **Honeywell** | Strategic Planning MBA, Intern | Muncie, IN | — | Dec 1 | [Apply ↗](https://coawp.com/go/c9b63e91-8f8e-4f2e-b138-b4f7cec34875?from=github-us-all) |
@@ -1122,7 +1122,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Cook Medical** | iMRI Clinical Training, Intern | Bloomington, IN | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/05605a48-c8b2-4325-b567-22da02e01394?from=github-us-all) |
 | ↳ | iMRI Financial & Reimbursement, Intern | Bloomington, IN | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/b11d945e-ba92-4204-9804-3d8c01c8dfea?from=github-us-all) |
 
-**[View 1,553 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 1,549 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
