@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**3,335 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**3,343 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
@@ -15,15 +15,15 @@ If this list helps, star it so you can find it again and other students can find
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 761 | 79 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,293 | 134 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 744 | 111 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 746 | 111 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 265 | 30 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 193 | 47 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 192 | 46 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,096 of 3,335</sub>
+<sub>The newest 1,095 of 3,343</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -81,7 +81,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Clinical Pathology, Intern | Mattawan, MI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/4f5cb507-c4a1-47c4-9cd1-bcfea93db279?from=github-us-all) |
 | ↳ | Immunochemistry, Intern | Horsham, PA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/53dc5439-310b-40ed-a384-c5293bfaa3e3?from=github-us-all) |
 | ↳ | Marketing Operations and Excellence, Intern | Wilmington, MA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/233130b2-4d0f-4b0f-8455-100050a7c34b?from=github-us-all) |
-| ↳ | Surgery Support, Intern | Mattawan, MI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/541db86e-9e0a-4b96-88ce-191059062fe8?from=github-us-all) |
 | **Cintas** | Intern | Lenexa, KS | — | Dec 10 | [Apply ↗](https://coawp.com/go/1dbf32fd-362c-4a1c-80e5-3f1b2201f196?from=github-us-all) |
 | ↳ | Intern | Huntington, WV | — | Dec 10 | [Apply ↗](https://coawp.com/go/2a7dad2a-b497-4252-8ec1-7f7622324e28?from=github-us-all) |
 | ↳ | Intern | Kailua, HI | — | Dec 10 | [Apply ↗](https://coawp.com/go/8023e267-f936-4c95-9419-932e280e5985?from=github-us-all) |
@@ -1124,7 +1123,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **HPE** | Networking Strategy and Execution MBA, Intern | Sunnyvale, CA | — | Nov 23 | [Apply ↗](https://coawp.com/go/a139027b-2940-48a4-9014-e3089d0550f0?from=github-us-all) |
 | **ICF** | Program Operations, Intern | Reston, VA<br>Virginia, MN<br><sub>+2 more</sub> | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/502d7c92-38d7-4c28-967c-6f1fe7fd2208?from=github-us-all) |
 
-**[View 2,239 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 2,248 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
