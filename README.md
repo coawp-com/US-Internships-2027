@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-**6,499 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
+**6,501 open internships, co-ops and student jobs** across the US, in every field. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Austin. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 1,511 | 227 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 1,972 | 260 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,604 | 269 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 1,606 | 270 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 545 | 82 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 530 | 113 |
 
@@ -23,7 +23,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,084 of 6,499</sub>
+<sub>The newest 1,084 of 6,501</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -247,6 +247,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Cushman & Wakefield** | EIC, Intern | Dallas, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/81b4aef8-e282-4ab9-9fd6-d80e3c052629?from=github-us-all) |
 | ↳ | Engineering, Intern | Boston, MA | — | Dec 17 | [Apply ↗](https://coawp.com/go/4db4c32d-0a57-4822-a0d4-37ded273edd7?from=github-us-all) |
 | **CVS Health** | Pharmacy, Intern | Corona, CA | — | Dec 17 | [Apply ↗](https://coawp.com/go/a1a4df5d-cda6-4f58-b698-8c901b54c3e0?from=github-us-all) |
+| **Delta Dental** | Talent Strategies, Intern | Okemos, MI<br><sub>Hybrid</sub> | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/d2de438c-e57c-42f4-ab73-b9675832ea4e?from=github-us-all) |
 | **Envita Solutions** | Data Analyst Operations, Intern | United States<br><sub>Remote</sub> | — | Dec 17 | [Apply ↗](https://coawp.com/go/ed810775-3634-4b5c-a927-2d4a09ed183c?from=github-us-all) |
 | **FedEx Freight** | Accounting, Intern | Memphis, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/4bf1dc19-e578-4a5e-81bc-9f168f543d58?from=github-us-all) |
 | **Galvion** | Manufacturing Engineer, Intern | Newport, VT | — | Dec 17 | [Apply ↗](https://coawp.com/go/00e0b54e-e9f1-45c9-a1fe-1d983ee41d8d?from=github-us-all) |
@@ -1110,9 +1111,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **The American Housing** | Test Engineering, Intern | Austin, TX | Spring, Summer, Fall 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/cddb396a-10e4-49f4-9b6b-4fe89163f5a2?from=github-us-all) |
 | **WSP** | Water Resources Engineering, Intern | Baltimore, MD | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/b22ffed3-d45f-41a7-9fc1-7000e25091cb?from=github-us-all) |
 | **Sinclair** | News, Intern | Charleston, WV | Spring 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/27cd8eb5-245b-466c-a741-75021d7d12e3?from=github-us-all) |
-| **RE/​SPEC** | Geology/​Engineering, Intern | Cheyenne, WY | Summer 2027<br><sub>4 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/e8e8c989-2997-4355-96e2-da05780aee59?from=github-us-all) |
 
-**[View 5,415 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 5,417 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
