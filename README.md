@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,184 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,207 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: New York City, San Francisco, Chicago, Austin and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,17 +25,17 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,218 | 113 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,226 | 113 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,872 | 144 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,170 | 142 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 810 | 47 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 646 | 55 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,178 | 142 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 812 | 47 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 651 | 55 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,244 of 9,184</sub>
+<sub>The newest 1,247 of 9,207</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -802,6 +802,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **PCL Construction** | Virtual Construction, Intern | Denver, CO | 3 months | Dec 16 | [Apply ↗](https://coawp.com/go/4b2cf410-5beb-4665-b259-b1ca5d1f3d25?from=github-us-all) |
 | **Perry Homes** | Construction Management, Intern | Jacksonville, FL | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/36240adf-a7bd-495d-a591-41b14f2ac3ed?from=github-us-all) |
 | **Roth Capital Partners** | Equity Research, Intern | Newport Beach, CA | — | Dec 16 | [Apply ↗](https://coawp.com/go/d659030c-1f1a-4de1-a572-ad82f97b9be3?from=github-us-all) |
+| **Ryan** | Real Property Tax, Intern | [Scottsdale, AZ](https://coawp.com/go/10c565b7-8b98-45f5-8e09-0e3e0322f441?from=github-us-all)<br>[Atlanta, GA](https://coawp.com/go/c9943c47-9cf6-4724-8e92-6e0d79b1eb63?from=github-us-all)<br>[Irvine, CA](https://coawp.com/go/33ad8aac-ad4d-49bb-950e-3a0747348105?from=github-us-all)<br>[Sacramento, CA](https://coawp.com/go/97751286-1635-4043-b826-744d0d62bd6a?from=github-us-all)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&company=ryan&q=%22Real%20Property%20Tax%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/10c565b7-8b98-45f5-8e09-0e3e0322f441?from=github-us-all) |
 | **Schaeffler** | Working Student | Armada, MI | — | Dec 16 | [Apply ↗](https://coawp.com/go/b65cc47d-7ce6-444c-a090-0d1627abd586?from=github-us-all) |
 | **Scotiabank** | Summer Student | Colorado | — | Dec 16 | [Apply ↗](https://coawp.com/go/2d53833c-47a5-438b-9185-15c390b3276c?from=github-us-all) |
 | **Skyworks Solutions** | AI Engineering, Co-op | Woburn, MA | Summer, Fall 2027<br><sub>6 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/ec7b0cc1-7988-407e-9fc9-d066706d6ef0?from=github-us-all) |
@@ -994,11 +995,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Quality Systems, Intern | Lexington, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ecd1a9f4-9a4e-4187-b118-fb3f59658b29?from=github-us-all) |
 | **TransUnion** | Business Operations, Intern | Chicago, IL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/cda17982-90ad-4656-b2e6-6777779dd72c?from=github-us-all) |
 | ↳ | Financial Planning & Analysis, Intern | Chicago, IL | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/dcc271ef-3f99-4e42-8d56-5810d1e366da?from=github-us-all) |
-| **Uline** | Outside Sales, Intern | Portland, OR<br>Vancouver, WA<br><sub>+1 more</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/2e66aee9-1d0e-4d13-9321-ee9283eb47cb?from=github-us-all) |
-| ↳ | Outside Sales, Intern | Seattle, WA<br>Tacoma, WA<br><sub>+1 more</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/d17654ed-39b6-4602-aae4-2d67b87e0a7d?from=github-us-all) |
-| **Utah Transit Authority** | Data Reporting and Analytics, Intern | Salt Lake City, UT | — | Dec 15 | [Apply ↗](https://coawp.com/go/16b1cf6e-c9c9-4f4c-a378-d3acd9fd904e?from=github-us-all) |
 
-**[View 7,940 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 7,960 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
