@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,163 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,161 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,17 +25,17 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,228 | 64 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,227 | 64 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,859 | 108 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,156 | 84 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 807 | 25 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 806 | 25 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 645 | 35 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,244 of 9,163</sub>
+<sub>The newest 1,244 of 9,161</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -539,7 +539,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Real World Evidence & Health Economics, Intern | Wilmington, DE | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/5829a965-11cb-4a9f-a560-5c27d842af02?from=github-us-all) |
 | **Belden** | Digital Marketing, Intern | East Syracuse, NY | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/afdfeb28-2e1b-4e33-b94a-cf6e5e066347?from=github-us-all) |
 | **BMW Group** | Quality Management Parts & Project Coordination, Intern | Spartanburg, SC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/8f701656-157c-4e8f-a9d9-7993024aa4c3?from=github-us-all) |
-| ↳ | Treasury Reporting, Intern | Woodcliff Lake, NJ | Spring, Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/67ed6ea5-aff3-4ae4-9425-0b821200d2c6?from=github-us-all) |
 | **Bristol Myers Squibb** | Cell Therapy Drug Product Process Development, Intern | Seattle, WA | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/91282230-424b-41b6-b6d3-0922beb27ddd?from=github-us-all) |
 | **Bunge** | Operations Engineering, Co-op | California | 4 months | Dec 17 | [Apply ↗](https://coawp.com/go/37a4e038-3698-4aea-922f-855790f97d35?from=github-us-all) |
 | **BWXT** | Design Stress Engineer, Intern | Barberton, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/e5edefed-3114-4702-98de-8e8df67e228e?from=github-us-all) |
@@ -996,8 +995,9 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Quality Systems & Knowledge Management, Intern | Lexington, MA | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/994bc531-085b-4e05-bf75-345bfacdfcc1?from=github-us-all) |
 | ↳ | Quality Systems, Intern | Lexington, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ecd1a9f4-9a4e-4187-b118-fb3f59658b29?from=github-us-all) |
 | **TransUnion** | Business Operations, Intern | Chicago, IL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/cda17982-90ad-4656-b2e6-6777779dd72c?from=github-us-all) |
+| ↳ | Financial Planning & Analysis, Intern | Chicago, IL | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/dcc271ef-3f99-4e42-8d56-5810d1e366da?from=github-us-all) |
 
-**[View 7,919 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 7,917 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
