@@ -8,15 +8,15 @@ Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: 
 
 ## New this week
 
-<sub>The newest 5 of 326 added in the past 7 days</sub>
+<sub>The newest 5 of 332 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **STCU** | Community Engagement, Intern | Liberty Lake, WA | 6 months | Dec 24 | [Apply ↗](https://coawp.com/go/48fb3dd3-5d82-4774-9a77-f5d2cc6d5a87?from=github-us-all) |
-| **Cummins** | Information Technology, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/ad4abd46-6612-4756-91e9-7cc9290cc362?from=github-us-all) |
-| ↳ | Electronic Systems, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/4af9b690-5f61-4741-8f8d-4b5f000b75df?from=github-us-all) |
-| ↳ | Electronic Systems, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/70a2730c-9723-4305-b09f-2d7c39e34899?from=github-us-all) |
-| ↳ | Human Resources, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/fe4137c0-0687-4fce-9702-a64aaac432ae?from=github-us-all) |
+| **Cummins** | Accounting, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/a820f86d-d352-4d37-bc04-792750544f59?from=github-us-all) |
+| ↳ | Environmental Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/95cd996c-fa26-4c6e-b66a-bb2a52a91fc9?from=github-us-all) |
+| ↳ | Ethics and Compliance, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/0b284579-81d2-4118-9f86-0f4b767dad41?from=github-us-all) |
+| ↳ | Finance Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/0bb77d12-b1c3-4efe-bed8-a33ae0fdeacf?from=github-us-all) |
+| ↳ | General Management, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/9b9c4e51-1d58-40f5-88f4-a63cf7143079?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -25,10 +25,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,227 | 61 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,861 | 107 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,228 | 64 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,861 | 108 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,158 | 84 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 809 | 23 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 808 | 25 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 645 | 35 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
@@ -39,6 +39,12 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Cummins** | Accounting, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/a820f86d-d352-4d37-bc04-792750544f59?from=github-us-all) |
+| ↳ | Environmental Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/95cd996c-fa26-4c6e-b66a-bb2a52a91fc9?from=github-us-all) |
+| ↳ | Ethics and Compliance, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/0b284579-81d2-4118-9f86-0f4b767dad41?from=github-us-all) |
+| ↳ | Finance Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/0bb77d12-b1c3-4efe-bed8-a33ae0fdeacf?from=github-us-all) |
+| ↳ | General Management, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/9b9c4e51-1d58-40f5-88f4-a63cf7143079?from=github-us-all) |
+| ↳ | Health, Safety & Environment, Intern | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/540e1525-89fd-4438-b4b9-d440b657dc60?from=github-us-all) |
 | **STCU** | Community Engagement, Intern | Liberty Lake, WA | 6 months | Dec 24 | [Apply ↗](https://coawp.com/go/48fb3dd3-5d82-4774-9a77-f5d2cc6d5a87?from=github-us-all) |
 | **Cummins** | Information Technology, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/ad4abd46-6612-4756-91e9-7cc9290cc362?from=github-us-all) |
 | ↳ | Electronic Systems, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/4af9b690-5f61-4741-8f8d-4b5f000b75df?from=github-us-all) |
@@ -990,12 +996,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Quality Systems & Knowledge Management, Intern | Lexington, MA | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/994bc531-085b-4e05-bf75-345bfacdfcc1?from=github-us-all) |
 | ↳ | Quality Systems, Intern | Lexington, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/ecd1a9f4-9a4e-4187-b118-fb3f59658b29?from=github-us-all) |
 | **TransUnion** | Business Operations, Intern | Chicago, IL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/cda17982-90ad-4656-b2e6-6777779dd72c?from=github-us-all) |
-| ↳ | Financial Planning & Analysis, Intern | Chicago, IL | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/dcc271ef-3f99-4e42-8d56-5810d1e366da?from=github-us-all) |
-| **Uline** | Outside Sales, Intern | Portland, OR<br>Vancouver, WA<br><sub>+1 more</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/2e66aee9-1d0e-4d13-9321-ee9283eb47cb?from=github-us-all) |
-| ↳ | Outside Sales, Intern | Seattle, WA<br>Tacoma, WA<br><sub>+1 more</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/d17654ed-39b6-4602-aae4-2d67b87e0a7d?from=github-us-all) |
-| **Utah Transit Authority** | Data Reporting and Analytics, Intern | Salt Lake City, UT | — | Dec 15 | [Apply ↗](https://coawp.com/go/16b1cf6e-c9c9-4f4c-a378-d3acd9fd904e?from=github-us-all) |
-| **Volga Partners** | AI Evaluator – Musicians, Singers & Music Students, Intern | United States<br><sub>Remote</sub> | — | Dec 15 | [Apply ↗](https://coawp.com/go/d084c2c2-be22-4e06-9729-ae4d85121227?from=github-us-all) |
-| **Westinghouse Electric** | Legal, Intern | Cranberry Township, PA | — | Dec 15 | [Apply ↗](https://coawp.com/go/febe440f-95ca-41cb-a867-5c20a0b7b7e4?from=github-us-all) |
 
 **[View 7,924 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
