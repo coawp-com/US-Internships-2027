@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,263 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,265 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, San Francisco, Chicago, Houston and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 656 added in the past 7 days</sub>
+<sub>The newest 5 of 658 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,17 +25,17 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,449 | 121 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,450 | 122 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,198 | 182 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,419 | 200 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 927 | 50 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 928 | 51 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 743 | 69 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,185 of 10,263</sub>
+<sub>The newest 1,187 of 10,265</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -118,6 +118,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | PW Officer – Right of Way Agent, Intern | Homewood, IL<br><sub>Remote</sub> | — | Dec 23 | [Apply ↗](https://coawp.com/go/5e7c31fe-6e63-4e5a-888f-e8b255bc1b2c?from=github-us-all) |
 | **Erickson Senior Living** | Server, Student | Highlands Ranch, CO | — | Dec 23 | [Apply ↗](https://coawp.com/go/3bf8f148-f93b-4a8f-853c-ed1a8cf6a733?from=github-us-all) |
 | **HealthCorps** | Teens Make Health Happen Marketing & Communications, Intern | [New Jersey](https://coawp.com/go/8d1c5dcb-2f40-4184-b3d7-ef52c052025a?from=github-us-all)<br>[Houston, TX](https://coawp.com/go/45199861-7aa8-4eb5-81c3-f6788f25e5cc?from=github-us-all)<br>[Flagstaff, AZ](https://coawp.com/go/a5945560-cfb6-403b-9b53-a6a425ba02e0?from=github-us-all) | — | Dec 23 | [Apply ↗](https://coawp.com/go/8d1c5dcb-2f40-4184-b3d7-ef52c052025a?from=github-us-all) |
+| **National Indemnity Company** | Resilience, Intern | Omaha, NE | — | Dec 23 | [Apply ↗](https://coawp.com/go/f5a11406-ee03-4345-8c1e-f487a196b59c?from=github-us-all) |
 | **Nestlé** | Engineering, Intern | Flagstaff, AZ | Spring 2027<br><sub>12 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/87bd4b63-504a-4e1f-a64f-86f50d84cd79?from=github-us-all) |
 | **Sartorius** | Research – Downstream Processing, Intern | Marlborough, MA | — | Dec 23 | [Apply ↗](https://coawp.com/go/fe9942d1-360c-4a6e-9aea-f4148f16fbd5?from=github-us-all) |
 | **UW Health** | Professional Radiologic, Intern | Rockford, IL | — | Dec 23 | [Apply ↗](https://coawp.com/go/90247efe-bf3d-4cd7-a427-142108b2cbbc?from=github-us-all) |
@@ -581,6 +582,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Nationwide** | E-Risk E&O Underwriting, Intern | Rockaway, NJ | Summer 2027<br><sub>3 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/71981f13-0fc6-4701-b2e7-fa93aeb40018?from=github-us-all) |
 | **Nationwide Children's Hospital** | Research – Mental & Behav Hlt, Intern | Columbus, OH | — | Dec 20 | [Apply ↗](https://coawp.com/go/757df8b1-1386-4c45-84c5-e7d94c113ffc?from=github-us-all) |
 | **Nestlé** | Finance Internal Controls, Intern | New York City, NY | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/03b26daf-e2c6-4ac1-b0c5-ed908df00008?from=github-us-all) |
+| **Netsmart** | Software Engineer, Intern | Overland Park, KS | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/663599a8-345d-46c2-bb82-c9421088e42f?from=github-us-all) |
 | **Nexstar** | Digital, Intern | Washington, DC | Spring 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/5edb8bfa-8424-4a89-bffb-60ebd3f4b88c?from=github-us-all) |
 | ↳ | Unpaid News, Intern | Washington, DC | Spring 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/8cb8fd9d-d817-48e3-b1e4-03205ca3c396?from=github-us-all) |
 | ↳ | Unpaid, Intern | Columbus, GA | — | Dec 20 | [Apply ↗](https://coawp.com/go/1eb5e614-2712-42be-850b-4368ed61c8f6?from=github-us-all) |
