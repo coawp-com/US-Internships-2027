@@ -8,7 +8,7 @@ Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: 
 
 ## New this week
 
-<sub>The newest 5 of 617 added in the past 7 days</sub>
+<sub>The newest 5 of 616 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,438 | 115 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,439 | 115 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,190 | 180 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,391 | 176 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,390 | 175 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 927 | 46 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 741 | 66 |
 
@@ -203,8 +203,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Grand Canyon Education** | Content Team Writer Student Worker | Phoenix, AZ | — | Dec 22 | [Apply ↗](https://coawp.com/go/644b9615-8e63-45cc-8d8c-e1d895fa5db0?from=github-us-all) |
 | **H.B. Fuller** | Finance, Intern | Saint Paul, MN<br><sub>Hybrid</sub> | 3 months | Dec 22 | [Apply ↗](https://coawp.com/go/32ccc6b8-a6a5-4188-8eef-5137577d6840?from=github-us-all) |
 | **John Deere** | Part-Time Supply Management, Student | Waterloo, IA | — | Dec 22 | [Apply ↗](https://coawp.com/go/38fb4a7e-cedc-4eef-b946-a9251c5a8221?from=github-us-all) |
-| **Kiewit** | Document Control, Intern | Omaha, NE | — | Dec 22 | [Apply ↗](https://coawp.com/go/64cca097-c247-4588-9ce5-622e499b5861?from=github-us-all) |
-| ↳ | Field/​Office Engineer, Intern | Costa Mesa, CA | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/eeb655ca-019e-488a-bb6a-5a59653171de?from=github-us-all) |
+| **Kiewit** | Field/​Office Engineer, Intern | Costa Mesa, CA | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/eeb655ca-019e-488a-bb6a-5a59653171de?from=github-us-all) |
 | ↳ | Machine Learning, Intern | Omaha, NE | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/5b86e120-c378-4b85-8e03-860f92146a82?from=github-us-all) |
 | ↳ | Piping Engineer, Intern | Houston, TX | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/a564f858-4da3-4994-9fbd-b9aea8ee6ee7?from=github-us-all) |
 | ↳ | Structural Engineer, Intern | [Houston, TX](https://coawp.com/go/b5aacb32-67c5-47b1-9968-2df2991164df?from=github-us-all)<br>[Lenexa, KS](https://coawp.com/go/e72839e1-0c8b-46e3-bb25-20453981243c?from=github-us-all)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&company=kiewit&q=%22Structural%20Engineer%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b5aacb32-67c5-47b1-9968-2df2991164df?from=github-us-all) |
@@ -1000,6 +999,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Planet** | Edge AI, Intern | San Francisco, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/d10ab412-5a0d-4f28-b407-38c67b747431?from=github-us-all) |
 | **BGE** | Land/​Site Development, Intern | [Raleigh, NC](https://coawp.com/go/fb2bf12a-c8ef-4812-86d3-08aab86a2a8c?from=github-us-all)<br>[Austin, TX](https://coawp.com/go/82df5a0a-a226-40d3-9ef0-f14e9c264758?from=github-us-all) | — | Dec 17 | [Apply ↗](https://coawp.com/go/fb2bf12a-c8ef-4812-86d3-08aab86a2a8c?from=github-us-all) |
 | ↳ | Transportation, Intern | Austin, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/04b1cd4c-4836-4027-a11e-09288a43995c?from=github-us-all) |
+| **Community Health Systems** | Cardiac Tele, Intern | Fort Wayne, IN | — | Dec 17 | [Apply ↗](https://coawp.com/go/539ce201-0dc6-49a6-ad0b-b431cc3a64fd?from=github-us-all) |
 
 **[View 9,029 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
