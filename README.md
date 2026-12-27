@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,224 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,217 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 668 added in the past 7 days</sub>
+<sub>The newest 5 of 667 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,16 +26,16 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,442 | 124 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,185 | 183 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,409 | 207 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 919 | 51 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,183 | 183 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,407 | 207 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 918 | 51 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 741 | 68 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,186 of 10,224</sub>
+<sub>The newest 1,186 of 10,217</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -139,7 +139,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Weave** | Data Engineer, Intern | Lehi, UT | — | Dec 23 | [Apply ↗](https://coawp.com/go/ef6cb4c2-9862-487f-8b0f-2dddfcc6d1c4?from=github-us-all) |
 | **Michael Baker International** | Aviation, Intern | Cleveland, OH | — | Dec 23 | [Apply ↗](https://coawp.com/go/b9cab5fa-3dd1-4190-83f3-de3ca366a166?from=github-us-all) |
 | **Northwell Health** | Registered Nurse – Ambulatory Urology, Student | Princeton, NJ | — | Dec 23 | [Apply ↗](https://coawp.com/go/ed7e009f-54d8-4655-ae09-f09d93d0cbce?from=github-us-all) |
-| **Atlantic Health System** | Legal, Intern | Morristown, NJ | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/a36c31f2-bc67-4af0-92df-9418ecbba4fb?from=github-us-all) |
 | **Silna Health** | AI Deployment Analyst, Intern | New York City, NY | — | Dec 23 | [Apply ↗](https://coawp.com/go/801c11e9-dc18-4c58-846b-9b618746a450?from=github-us-all) |
 | **Vallourec** | Data Analyst, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/10ab0005-16fa-4d64-a779-4a61e8aaf5ad?from=github-us-all) |
 | ↳ | Business Development Data & Analytics, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/ba552a7b-fd97-46e2-9be8-cd8d4241e04b?from=github-us-all) |
@@ -1008,8 +1007,9 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Information and Library Science, Intern | Chicago, IL | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/a97a12fc-4ce2-47bd-b565-f4152a0d326b?from=github-us-all) |
 | ↳ | Strategy and Risk, Intern | Atlanta, GA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/b081cce6-cff0-4620-9ebb-0a691c25f349?from=github-us-all) |
 | **Tyson Foods** | Maintenance, Intern | Clarksville, AR | 12 months | Dec 17 | [Apply ↗](https://coawp.com/go/cb299b2c-8bd6-4e20-b475-9fe8fa54009f?from=github-us-all) |
+| **UMC Health System** | Spiritual Care Chaplain, Intern | United States | — | Dec 17 | [Apply ↗](https://coawp.com/go/b6efbe4a-2210-4106-a3dc-3ba9cfcb9714?from=github-us-all) |
 
-**[View 9,038 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,031 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
