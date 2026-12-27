@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,242 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,221 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 659 added in the past 7 days</sub>
+<sub>The newest 5 of 658 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,17 +25,17 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,449 | 123 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,190 | 182 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,410 | 200 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 924 | 51 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 742 | 69 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,441 | 123 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,189 | 182 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,403 | 200 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 920 | 51 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 741 | 68 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,187 of 10,242</sub>
+<sub>The newest 1,186 of 10,221</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -441,7 +441,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **The Wonderful Company** | CSR – Grants, Intern | Los Angeles, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/639ff8b2-7b1f-436f-bc22-d7a489576e8f?from=github-us-all) |
 | **AECOM** | Aviation Planning, Intern | Philadelphia, PA | Winter 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/cf15322e-fa56-4787-a44b-d27a771e0397?from=github-us-all) |
 | **WSP** | Mechanical Engineering, Intern | New York City, NY | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/8c4a3e60-222a-4246-8187-c5b5cb5d7c23?from=github-us-all) |
-| **Providence** | Student, Intern | Portland, OR | — | Dec 21 | [Apply ↗](https://coawp.com/go/70311c2d-5a6d-4e5d-9446-924d2167e3ad?from=github-us-all) |
 | **Eurofins** | Biochemistry, Intern | Lancaster, PA | — | Dec 21 | [Apply ↗](https://coawp.com/go/d2da26f0-21b7-487a-a3bb-54c8c0b84e6a?from=github-us-all) |
 | **Formlabs** | Talent Brand, Intern | Somerville, MA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/5d23eb2e-92a6-45a4-ad01-ab00006fe88d?from=github-us-all) |
 | **BEUMER Group** | AI Development, Intern | Somerset, NJ | — | Dec 21 | [Apply ↗](https://coawp.com/go/fbd7cc01-95a2-4129-8bfa-58b0d638bce7?from=github-us-all) |
@@ -1010,7 +1009,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Vertex Pharmaceuticals** | Analytical Development – Drug Substance Control Strategy, Intern | Boston, MA | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/cf04aef1-1e07-4676-9315-dd4bf7ed048c?from=github-us-all) |
 | ↳ | Clinical Trial Strategy & Delivery, Intern | Boston, MA | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/95b9440e-4a41-4f9e-86f2-3563332bd132?from=github-us-all) |
 
-**[View 9,055 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,035 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
