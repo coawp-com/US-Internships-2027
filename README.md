@@ -2,21 +2,21 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,815 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,830 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 346 added in the past 7 days</sub>
+<sub>The newest 26 of 353 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Intertape Polymer Group** | Engineering, Co-op | Marysville, MI | — | Dec 28 | [Apply ↗](https://coawp.com/go/efcbfbcc-f40e-4aab-aeca-c833e2f8fb14?from=github-us-all) |
+| **Cintas** | Intern | [Emmaus, PA](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-all)<br>[Decatur, GA](https://coawp.com/go/31bd2b39-b5e0-4fe8-bf08-5cfd826a29a7?from=github-us-all)<br>[Denver, CO](https://coawp.com/go/4c9423ea-6a91-4994-af69-4bbabf986137?from=github-us-all)<br>[Albuquerque, NM](https://coawp.com/go/af6e6b42-0b52-450f-abba-c368c545b604?from=github-us-all)<br><sub>[+18 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-all) |
+| **Lincoln Electric** | Electrical Engineering Assistant, Intern | Coldwater, OH | — | Dec 27 | [Apply ↗](https://coawp.com/go/431dac71-9750-4450-bb12-c34b732c9a29?from=github-us-all) |
 | **Powell Industries** | Mechanical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/ca2cecfd-657e-4208-972c-975b529cfa5b?from=github-us-all) |
 | ↳ | Electrical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/40b263e0-9b8e-4dde-bc79-241bf52ecd22?from=github-us-all) |
-| ↳ | Corporate Sales, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/01cf38f0-c943-4fc8-bf5b-d1f0352a39cd?from=github-us-all) |
-| ↳ | Manufacturing Engineering, Intern | Northlake, IL | — | Dec 27 | [Apply ↗](https://coawp.com/go/228b1188-1cfc-4a91-8665-2468ff88ee4f?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -25,21 +25,23 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,410 | 60 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,985 | 105 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,282 | 109 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 907 | 22 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,412 | 60 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,985 | 106 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,285 | 115 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 917 | 22 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 720 | 33 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,187 of 9,815</sub>
+<sub>The newest 1,184 of 9,830</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Intertape Polymer Group** | Engineering, Co-op | [Marysville, MI](https://coawp.com/go/efcbfbcc-f40e-4aab-aeca-c833e2f8fb14?from=github-us-all)<br>[Carlstadt, NJ](https://coawp.com/go/9337feaf-b6fa-43f3-ad06-2cd40b57db41?from=github-us-all) | — | Dec 28 | [Apply ↗](https://coawp.com/go/efcbfbcc-f40e-4aab-aeca-c833e2f8fb14?from=github-us-all) |
+| **Cintas** | Intern | [Emmaus, PA](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-all)<br>[Decatur, GA](https://coawp.com/go/31bd2b39-b5e0-4fe8-bf08-5cfd826a29a7?from=github-us-all)<br>[Denver, CO](https://coawp.com/go/4c9423ea-6a91-4994-af69-4bbabf986137?from=github-us-all)<br>[Albuquerque, NM](https://coawp.com/go/af6e6b42-0b52-450f-abba-c368c545b604?from=github-us-all)<br><sub>[+77 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-all) |
+| **Lincoln Electric** | Electrical Engineering Assistant, Intern | Coldwater, OH | — | Dec 27 | [Apply ↗](https://coawp.com/go/431dac71-9750-4450-bb12-c34b732c9a29?from=github-us-all) |
 | **Powell Industries** | Mechanical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/ca2cecfd-657e-4208-972c-975b529cfa5b?from=github-us-all) |
 | ↳ | Electrical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/40b263e0-9b8e-4dde-bc79-241bf52ecd22?from=github-us-all) |
 | ↳ | Corporate Sales, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/01cf38f0-c943-4fc8-bf5b-d1f0352a39cd?from=github-us-all) |
@@ -62,7 +64,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Cargill** | Engineer, Co-op | Minneapolis, MN | Summer 2027<br><sub>7 or 8 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/6ac429e6-93b1-4a86-bfc4-a79f53b8c861?from=github-us-all) |
 | ↳ | Grain Origination Sales, Intern | Olathe, KS | Summer 2027<br><sub>3 months</sub> | Dec 25 | [Apply ↗](https://coawp.com/go/410e003c-72e3-44ba-8e91-403da297035f?from=github-us-all) |
 | ↳ | Ingredient Chemistry, Intern | Plymouth, MN | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/f5f286ae-6d1a-47cf-98e6-992ae4006feb?from=github-us-all) |
-| **Cintas** | Intern | [Rockaway, NJ](https://coawp.com/go/ba1da8c0-bb7f-420a-82b0-7eed1bd0fb52?from=github-us-all)<br>[Philadelphia, PA](https://coawp.com/go/deefbd04-afe5-4b40-8ddf-8f989345dc23?from=github-us-all)<br>[Central Islip, NY](https://coawp.com/go/e703cf9c-c047-4a35-a6e6-1e899c9d29d7?from=github-us-all)<br>[Lawrenceville, GA](https://coawp.com/go/70419a57-c86a-49d5-bac7-db5dab8bcd8f?from=github-us-all)<br><sub>[+77 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 25 | [Apply ↗](https://coawp.com/go/ba1da8c0-bb7f-420a-82b0-7eed1bd0fb52?from=github-us-all) |
 | **Kiewit** | Civil Engineer, Intern | Lenexa, KS | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/5396f2c8-3a68-4695-b26b-26b8e83e589f?from=github-us-all) |
 | ↳ | Commissioning Engineer, Intern | Lenexa, KS | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/af7f9427-41a7-4b90-8129-a89eddaaf1c1?from=github-us-all) |
 | ↳ | Electrical Design, Intern | Lenexa, KS | Summer 2027 | Dec 25 | [Apply ↗](https://coawp.com/go/ff801450-6191-4e83-9f41-cc943384a953?from=github-us-all) |
@@ -1005,12 +1006,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Ryan Companies** | Field Engineer, Intern | Seattle, WA | — | Dec 17 | [Apply ↗](https://coawp.com/go/d174ae7f-1648-4571-af20-72c14613112b?from=github-us-all) |
 | **Saint Luke's** | Nursing – Medical Specialty, Intern | Lee's Summit, MO | — | Dec 17 | [Apply ↗](https://coawp.com/go/e9450318-2615-4f97-9410-eb9b469c29a8?from=github-us-all) |
 | **Salesforce** | Product & Program Management, Intern | San Francisco, CA<br>New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/d3a31ea0-96c3-4b8e-b185-665bc027d29a?from=github-us-all) |
-| **Schweitzer Engineering Laboratories** | Administrative, Intern | Fairview Heights, IL | — | Dec 17 | [Apply ↗](https://coawp.com/go/c3745323-9755-43cb-a623-56b26b6c3ef8?from=github-us-all) |
-| ↳ | Electrical Engineering – Automation, Intern | Alpharetta, GA | — | Dec 17 | [Apply ↗](https://coawp.com/go/8603d49e-a529-49b5-b53c-c6a092348998?from=github-us-all) |
-| **Shaw Industries Group** | High School Work-Based Learning – MakerSpace, Intern | Dalton, GA | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/c3a1dcdf-b976-4a6c-82d8-96f9bf9e43d7?from=github-us-all) |
-| **Shell** | Digital Technology, Intern | Houston, TX | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/fdeed12a-016e-4b80-98dc-1d367991c7a0?from=github-us-all) |
 
-**[View 8,628 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,646 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
