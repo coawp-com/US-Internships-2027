@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,959 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,958 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 431 added in the past 7 days</sub>
+<sub>The newest 5 of 430 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,450 | 71 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,033 | 141 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,306 | 129 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,305 | 128 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 927 | 25 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 730 | 47 |
 
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,184 of 9,959</sub>
+<sub>The newest 1,184 of 9,958</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -160,7 +160,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **The Wonderful Company** | CSR Strategy, Intern | Los Angeles, CA | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/9911b8be-e1f0-4f81-9640-2943cb00bd46?from=github-us-all) |
 | ↳ | CSR – Graphic Design, Intern | Los Angeles, CA | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/871f2909-b85b-4187-86c6-abdc4d817350?from=github-us-all) |
 | **DTCC** | Product Management, Intern | Jersey City, NJ<br>Tampa, FL | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/e6f1b35b-13e0-4c5a-8c85-620a8420eeab?from=github-us-all) |
-| **Clera** | Founder Associate, Intern | San Francisco, CA | — | Dec 24 | [Apply ↗](https://coawp.com/go/99242373-f2a7-4c70-b568-d737a5bf00b0?from=github-us-all) |
 | **Ascension** | Nurse – Oncology, Intern | Wichita, KS | — | Dec 24 | [Apply ↗](https://coawp.com/go/e072bf35-c42b-44dd-8097-afd6bfbc8a89?from=github-us-all) |
 | **SOCOTEC Global** | Life Safety – Fire & Life Safety Engineering, Intern | [Coral Gables, FL](https://coawp.com/go/58d24c29-4fe0-4a5e-a739-3565d3b07178?from=github-us-all)<br>[Worcester, MA](https://coawp.com/go/c78d3429-d962-417a-8e34-48583d23d147?from=github-us-all) | — | Dec 24 | [Apply ↗](https://coawp.com/go/58d24c29-4fe0-4a5e-a739-3565d3b07178?from=github-us-all) |
 | ↳ | Building Envelope, Intern | [Boston, MA](https://coawp.com/go/c49a2fc8-3778-4525-b60e-36828d5f3a51?from=github-us-all)<br>[Fort Lauderdale, FL](https://coawp.com/go/35995dc0-23d9-4ffe-932e-f2c3dfc03874?from=github-us-all)<br>[New York City, NY](https://coawp.com/go/2cf487d0-95a1-435c-8c99-d45e7e9a0add?from=github-us-all) | — | Dec 24 | [Apply ↗](https://coawp.com/go/c49a2fc8-3778-4525-b60e-36828d5f3a51?from=github-us-all) |
@@ -989,8 +988,9 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Belden** | Digital Marketing, Intern | East Syracuse, NY | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/afdfeb28-2e1b-4e33-b94a-cf6e5e066347?from=github-us-all) |
 | **BMW Group** | Quality Management Parts & Project Coordination, Intern | Spartanburg, SC | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/8f701656-157c-4e8f-a9d9-7993024aa4c3?from=github-us-all) |
 | **Bristol Myers Squibb** | Cell Therapy Drug Product Process Development, Intern | Seattle, WA | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/91282230-424b-41b6-b6d3-0922beb27ddd?from=github-us-all) |
+| ↳ | Upstream Weekend Bioprocess Associate, Co-op | Devens, MA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/10ccd166-1eb0-4d5d-85af-aa7cb8e9f669?from=github-us-all) |
 
-**[View 8,775 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,774 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
