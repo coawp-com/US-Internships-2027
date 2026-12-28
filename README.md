@@ -2,21 +2,21 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,919 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,920 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 403 added in the past 7 days</sub>
+<sub>The newest 6 of 404 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Shamrock Foods** | Human Resources, Intern | Phoenix, AZ | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/82f481f9-317f-4d44-b2cc-a120de75fd40?from=github-us-all) |
+| **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst, Intern | Cincinnati, OH | Winter 2027<br><sub>3 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c3ffd88f-43d4-41ba-b1df-438ffd323e5e?from=github-us-all) |
 | **Lifepoint Health** | Nurse Extern (RN), Intern | Lawrenceburg, TN | — | Dec 28 | [Apply ↗](https://coawp.com/go/d6d2fd46-ce46-48cb-8bc2-9c9acaf8d653?from=github-us-all) |
 | **Stantec** | Power Delivery Engineering, Intern | Salt Lake City, UT | — | Dec 28 | [Apply ↗](https://coawp.com/go/fd49689d-b2cd-4d5b-811e-196d36071ccf?from=github-us-all) |
 | **Northwestern Medicine** | Certified Nursing Assistant Program, Intern | [Winfield, IL](https://coawp.com/go/f9c00103-4434-46e5-ab31-e94853c0222f?from=github-us-all)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&company=northwestern-medicine&q=%22Certified%20Nursing%20Assistant%20Program%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/f9c00103-4434-46e5-ab31-e94853c0222f?from=github-us-all) |
-| **Legrand** | Operations Engineering, Intern | Mascoutah, IL | — | Dec 28 | [Apply ↗](https://coawp.com/go/5f05ed12-b8f8-4483-8a71-eb9a0381df24?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,434 | 63 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,435 | 64 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,014 | 129 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,304 | 126 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 923 | 25 |
@@ -35,11 +35,12 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,182 of 9,919</sub>
+<sub>The newest 1,182 of 9,920</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Shamrock Foods** | Human Resources, Intern | Phoenix, AZ | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/82f481f9-317f-4d44-b2cc-a120de75fd40?from=github-us-all) |
+| **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst, Intern | Cincinnati, OH | Winter 2027<br><sub>3 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c3ffd88f-43d4-41ba-b1df-438ffd323e5e?from=github-us-all) |
 | **Lifepoint Health** | Nurse Extern (RN), Intern | Lawrenceburg, TN | — | Dec 28 | [Apply ↗](https://coawp.com/go/d6d2fd46-ce46-48cb-8bc2-9c9acaf8d653?from=github-us-all) |
 | **Stantec** | Power Delivery Engineering, Intern | Salt Lake City, UT | — | Dec 28 | [Apply ↗](https://coawp.com/go/fd49689d-b2cd-4d5b-811e-196d36071ccf?from=github-us-all) |
 | **Northwestern Medicine** | Certified Nursing Assistant Program, Intern | [Winfield, IL](https://coawp.com/go/f9c00103-4434-46e5-ab31-e94853c0222f?from=github-us-all)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&company=northwestern-medicine&q=%22Certified%20Nursing%20Assistant%20Program%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/f9c00103-4434-46e5-ab31-e94853c0222f?from=github-us-all) |
@@ -989,9 +990,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Mechanical Engineer, Intern | Saddle Brook, NJ | — | Dec 17 | [Apply ↗](https://coawp.com/go/ad8fc469-ef79-4fa1-bbf9-899408eb9a5a?from=github-us-all) |
 | ↳ | Software Engineer, Intern | Saddle Brook, NJ | — | Dec 17 | [Apply ↗](https://coawp.com/go/b9bcc28c-3bb6-41c5-ad1f-ab6bbc80a15a?from=github-us-all) |
 | ↳ | Supply Chain, Intern | Saddle Brook, NJ | — | Dec 17 | [Apply ↗](https://coawp.com/go/217e91c5-7788-4365-a96f-b70282d9dcde?from=github-us-all) |
-| **Cushman & Wakefield** | Engineering, Intern | Boston, MA | — | Dec 17 | [Apply ↗](https://coawp.com/go/4db4c32d-0a57-4822-a0d4-37ded273edd7?from=github-us-all) |
 
-**[View 8,737 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,738 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
