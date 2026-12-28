@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,925 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,930 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,441 | 67 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,019 | 137 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,442 | 67 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,023 | 137 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,300 | 127 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 926 | 25 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 727 | 44 |
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,177 of 9,925</sub>
+<sub>The newest 1,177 of 9,930</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -423,6 +423,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Software Engineering, Intern | Centreville, VA | — | Dec 21 | [Apply ↗](https://coawp.com/go/d5e2db84-388f-4145-9241-2ed9cd01fec4?from=github-us-all) |
 | ↳ | Test Product Engineering, Intern | Simi Valley, CA | 3 months | Dec 21 | [Apply ↗](https://coawp.com/go/283dd16b-158e-4a43-9be7-3a5d2da3d3fb?from=github-us-all) |
 | **Allen Lund Company** | Internship | [Saint Louis Park, MN](https://coawp.com/go/6e03719d-6d8f-437e-84ec-bd63a6e1ae31?from=github-us-all)<br>[Orlando, FL](https://coawp.com/go/51ebebb7-b271-4deb-958f-1e83e3ae61d5?from=github-us-all) | — | Dec 21 | [Apply ↗](https://coawp.com/go/6e03719d-6d8f-437e-84ec-bd63a6e1ae31?from=github-us-all) |
+| **Amentum** | Software Engineer, Intern | Huntsville, AL | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/1894841a-992b-4b92-b787-c3a6dbbfe701?from=github-us-all) |
 | **AMETEK** | OMNI, Intern | Milford, NH | — | Dec 21 | [Apply ↗](https://coawp.com/go/af6ba28e-af82-455d-b480-b2f291714675?from=github-us-all) |
 | **ASML** | DUV UIR, Intern | Chandler, AZ | — | Dec 21 | [Apply ↗](https://coawp.com/go/603479b5-ec69-4e85-a6b3-b9212a7bc493?from=github-us-all) |
 | ↳ | Process Engineer – Cleaning & Contamination Control, Intern | Wilton, CT | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/08f15975-55c8-4662-9bc7-b050a3834841?from=github-us-all) |
@@ -982,9 +983,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Materials & Inventory Analyst, Intern | Barberton, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/198e186b-c9bc-49e5-8483-204e56f058e5?from=github-us-all) |
 | ↳ | Quality Assurance Engineer, Intern | Indiana | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/e5efd5a4-b0d4-4da4-b966-63314fec1b67?from=github-us-all) |
 | ↳ | Quality Control Engineer, Intern | Indiana | — | Dec 17 | [Apply ↗](https://coawp.com/go/c1314960-c855-4278-b430-bffec53d896a?from=github-us-all) |
-| ↳ | Safety, Intern | Barberton, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/3ff4e28a-1738-4d15-8c21-84850172a31b?from=github-us-all) |
 
-**[View 8,748 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,753 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
