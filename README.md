@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,783 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,786 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 537 added in the past 7 days</sub>
+<sub>The newest 5 of 541 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,16 +26,16 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,402 | 105 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,978 | 148 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,268 | 170 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 907 | 38 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 717 | 52 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,978 | 150 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,269 | 170 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 909 | 38 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 717 | 53 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,187 of 9,783</sub>
+<sub>The newest 1,187 of 9,786</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -74,6 +74,10 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Finance Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/0bb77d12-b1c3-4efe-bed8-a33ae0fdeacf?from=github-us-all) |
 | ↳ | General Management, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/9b9c4e51-1d58-40f5-88f4-a63cf7143079?from=github-us-all) |
 | ↳ | Health, Safety & Environment, Intern | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/540e1525-89fd-4438-b4b9-d440b657dc60?from=github-us-all) |
+| **Bunge** | EHS, Intern | Bellevue, WA | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/65820976-f19e-4a8c-a04c-30e30cf713fe?from=github-us-all) |
+| ↳ | North America Emerging Talent Program, Intern | United States | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/ddbfa105-a80b-4009-9521-078561c37a98?from=github-us-all) |
+| ↳ | Operations Engineering, Intern | Council Bluffs, IA | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/97b74710-64b7-44a0-9b21-a70bdaf17f61?from=github-us-all) |
+| ↳ | QFS, Intern | Channahon, IL | Summer 2027<br><sub>3 months</sub> | Dec 24 | [Apply ↗](https://coawp.com/go/2ddcd15e-d25d-4ae5-98ee-ad420ff6779a?from=github-us-all) |
 | **ConnectPrep** | Data Analyst, Intern | Washington, DC<br><sub>Remote</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/93099279-64c0-4c2f-9585-d3a9d5475667?from=github-us-all) |
 | **Lanteris Space** | Mechanical Engineering, Intern | San Jose, CA | — | Dec 24 | [Apply ↗](https://coawp.com/go/6ba6a842-b9de-4685-824e-18a2151d8c0a?from=github-us-all) |
 | **STCU** | Community Engagement, Intern | Liberty Lake, WA | 6 months | Dec 24 | [Apply ↗](https://coawp.com/go/48fb3dd3-5d82-4774-9a77-f5d2cc6d5a87?from=github-us-all) |
@@ -1005,12 +1009,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Middle Market Underwriting, Intern | New York City, NY | — | Dec 17 | [Apply ↗](https://coawp.com/go/d58e1ba3-6e73-4326-96f2-4b1d5b881a11?from=github-us-all) |
 | ↳ | Operations, Intern | Morristown, NJ | — | Dec 17 | [Apply ↗](https://coawp.com/go/45012fd2-6f99-42d9-a1bd-0cc7bfd19fac?from=github-us-all) |
 | ↳ | Pricing, Intern | New York City, NY<br><sub>Hybrid</sub> | — | Dec 17 | [Apply ↗](https://coawp.com/go/8cd506f0-c836-4154-88fa-6406ea3e8e92?from=github-us-all) |
-| ↳ | Primary Retail Casualty Underwriting, Intern | New York City, NY | — | Dec 17 | [Apply ↗](https://coawp.com/go/2cef8411-dbb4-4d39-9ef2-0a517763638c?from=github-us-all) |
-| ↳ | Professional Liability Healthcare Underwriting, Intern | Los Angeles, CA | — | Dec 17 | [Apply ↗](https://coawp.com/go/039f5378-d4dd-456b-a0e7-50497209f2b2?from=github-us-all) |
-| ↳ | Risk Control, Intern | Alpharetta, GA | — | Dec 17 | [Apply ↗](https://coawp.com/go/01a92d32-1eee-48ef-bbbb-5e5bed6916c4?from=github-us-all) |
-| ↳ | Surety Underwriting, Intern | Conshohocken, PA<br>Morristown, NJ<br><sub>+1 more</sub> | — | Dec 17 | [Apply ↗](https://coawp.com/go/92bdb1bb-e9b9-484f-b37f-a7e5db345787?from=github-us-all) |
 
-**[View 8,596 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,599 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
