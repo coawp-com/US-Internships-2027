@@ -2,21 +2,21 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,814 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,815 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 345 added in the past 7 days</sub>
+<sub>The newest 5 of 346 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Intertape Polymer Group** | Engineering, Co-op | Marysville, MI | — | Dec 28 | [Apply ↗](https://coawp.com/go/efcbfbcc-f40e-4aab-aeca-c833e2f8fb14?from=github-us-all) |
 | **Powell Industries** | Mechanical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/ca2cecfd-657e-4208-972c-975b529cfa5b?from=github-us-all) |
 | ↳ | Electrical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/40b263e0-9b8e-4dde-bc79-241bf52ecd22?from=github-us-all) |
 | ↳ | Corporate Sales, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/01cf38f0-c943-4fc8-bf5b-d1f0352a39cd?from=github-us-all) |
 | ↳ | Manufacturing Engineering, Intern | Northlake, IL | — | Dec 27 | [Apply ↗](https://coawp.com/go/228b1188-1cfc-4a91-8665-2468ff88ee4f?from=github-us-all) |
-| ↳ | Strategic Sourcing, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/24bff5eb-1866-4129-97c2-0caf01cfeb03?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,410 | 60 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,984 | 104 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,985 | 105 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,282 | 109 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 907 | 22 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 720 | 33 |
@@ -35,10 +35,11 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,186 of 9,814</sub>
+<sub>The newest 1,187 of 9,815</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Intertape Polymer Group** | Engineering, Co-op | [Marysville, MI](https://coawp.com/go/efcbfbcc-f40e-4aab-aeca-c833e2f8fb14?from=github-us-all)<br>[Carlstadt, NJ](https://coawp.com/go/9337feaf-b6fa-43f3-ad06-2cd40b57db41?from=github-us-all) | — | Dec 28 | [Apply ↗](https://coawp.com/go/efcbfbcc-f40e-4aab-aeca-c833e2f8fb14?from=github-us-all) |
 | **Powell Industries** | Mechanical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/ca2cecfd-657e-4208-972c-975b529cfa5b?from=github-us-all) |
 | ↳ | Electrical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/40b263e0-9b8e-4dde-bc79-241bf52ecd22?from=github-us-all) |
 | ↳ | Corporate Sales, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/01cf38f0-c943-4fc8-bf5b-d1f0352a39cd?from=github-us-all) |
@@ -683,7 +684,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **X-energy** | Mechanical Engineering, Intern | Gaithersburg, MD | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/4c91074e-9c29-4af5-b708-5f58d8bb4087?from=github-us-all) |
 | **Zoetis** | Corporate Affairs, Intern | Parsippany, NJ | — | Dec 20 | [Apply ↗](https://coawp.com/go/83d203ec-d1e3-4c9d-96e4-ae5207a92bb0?from=github-us-all) |
 | **AbbVie** | Business Technology Solutions, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/4f9c67a5-1ebd-4ea2-9b85-4e809ea4a587?from=github-us-all) |
-| **Intertape Polymer Group** | Engineering, Co-op | Carlstadt, NJ | — | Dec 20 | [Apply ↗](https://coawp.com/go/9337feaf-b6fa-43f3-ad06-2cd40b57db41?from=github-us-all) |
 | **AMETEK** | Electrical Engineering, Intern | Kent, OH | Summer 2027 | Dec 19 | [Apply ↗](https://coawp.com/go/ee2b2d8a-e03e-409e-9ed0-ad83f94c543f?from=github-us-all) |
 | ↳ | Engineering, Intern | [Lancaster, PA](https://coawp.com/go/3f318330-305b-4263-9e12-93c8b2a9b2e1?from=github-us-all)<br>[Pennsylvania](https://coawp.com/go/a63ed44c-dc81-432b-b760-8215ad853df3?from=github-us-all)<br>[Collegeville, PA](https://coawp.com/go/413563ec-5af1-4463-b89b-55c3edb38b4c?from=github-us-all)<br>[New Bedford, MA](https://coawp.com/go/ad7c8205-5354-406b-b466-d2ba205649b6?from=github-us-all)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&company=ametek&q=%22Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 19 | [Apply ↗](https://coawp.com/go/3f318330-305b-4263-9e12-93c8b2a9b2e1?from=github-us-all) |
 | **Black & Veatch** | Construction – Field, Intern | Kansas | Summer 2027 | Dec 19 | [Apply ↗](https://coawp.com/go/06d7c356-359d-41a7-8fd9-e40ed82329bf?from=github-us-all) |
