@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,862 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **9,866 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,421 | 60 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,991 | 110 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 2,995 | 110 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,296 | 119 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 920 | 25 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 723 | 36 |
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,182 of 9,862</sub>
+<sub>The newest 1,182 of 9,866</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -365,9 +365,13 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Bosch** | AI/​ML – Foundation Models, Intern | Sunnyvale, CA | — | Dec 21 | [Apply ↗](https://coawp.com/go/22c7f055-e866-43f0-af63-e140737043e9?from=github-us-all) |
 | **ABB** | Project Mechanical Engineering, Intern | Mebane, NC | — | Dec 21 | [Apply ↗](https://coawp.com/go/19507390-c424-4ea8-b3ec-8e50cfffe994?from=github-us-all) |
 | **Ace Hardware** | Supply Chain Replenishment Planning, Intern | Oak Brook, IL | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/b75e2a1c-ba3a-4e66-8f49-9bf50f2019df?from=github-us-all) |
-| **Aero** | Operations and Manufacturing Process Undergraduate, Intern | El Segundo, CA | — | Dec 21 | [Apply ↗](https://coawp.com/go/4718d1db-2908-4ec5-967b-2b9ef3bbb201?from=github-us-all) |
+| **Aero** | 2027 Communication and Signals Processing Undergraduate Intern | Chantilly, VA | — | Dec 21 | [Apply ↗](https://coawp.com/go/03a6216c-8c0d-4d6a-8fd5-c5adf530b3b3?from=github-us-all) |
+| ↳ | Operations and Manufacturing Process Undergraduate, Intern | El Segundo, CA | — | Dec 21 | [Apply ↗](https://coawp.com/go/4718d1db-2908-4ec5-967b-2b9ef3bbb201?from=github-us-all) |
 | ↳ | Tracking Architecture and Performance Graduate, Intern | El Segundo, CA<br>Colorado Springs, CO | — | Dec 21 | [Apply ↗](https://coawp.com/go/b3ebd6f6-7b06-43c4-8d3a-bf068b929535?from=github-us-all) |
-| **AeroVironment** | Electrical Engineering, Intern | [San Luis Obispo, CA](https://coawp.com/go/46f959f5-d690-4245-8a49-e1ccb8854f81?from=github-us-all)<br>[Moorpark, CA](https://coawp.com/go/dcb5cc78-270b-4ce4-abfb-acf90f840e56?from=github-us-all) | 3 months | Dec 21 | [Apply ↗](https://coawp.com/go/46f959f5-d690-4245-8a49-e1ccb8854f81?from=github-us-all) |
+| **AeroVironment** | Autonomy & Robotics Engineering, Intern | Moorpark, CA | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/049984d5-c6bf-4c6a-92cc-3b819c2243c3?from=github-us-all) |
+| ↳ | Electrical Engineering, Intern | [San Luis Obispo, CA](https://coawp.com/go/46f959f5-d690-4245-8a49-e1ccb8854f81?from=github-us-all)<br>[Moorpark, CA](https://coawp.com/go/dcb5cc78-270b-4ce4-abfb-acf90f840e56?from=github-us-all) | 3 months | Dec 21 | [Apply ↗](https://coawp.com/go/46f959f5-d690-4245-8a49-e1ccb8854f81?from=github-us-all) |
+| ↳ | Electrical Engineering, Intern | Simi Valley, CA | — | Dec 21 | [Apply ↗](https://coawp.com/go/e044a190-2736-4eeb-933a-3d50ae39179c?from=github-us-all) |
+| ↳ | GNC /​ Autonomy Engineering, Intern | Simi Valley, CA | 3 months | Dec 21 | [Apply ↗](https://coawp.com/go/4062b8a5-9224-444d-8abd-1a4e1a0378eb?from=github-us-all) |
 | ↳ | Machine Learning Engineering, Intern | Centreville, VA | — | Dec 21 | [Apply ↗](https://coawp.com/go/ea29794d-4c5e-4b05-bff2-90c2b82fd03b?from=github-us-all) |
 | ↳ | Product Engineering, Intern | Simi Valley, CA | 3 months | Dec 21 | [Apply ↗](https://coawp.com/go/45feb4b2-1d72-4c71-9471-80d4dbde3ec6?from=github-us-all) |
 | ↳ | Software Engineering – Underwater Robotics, Intern | Pottstown, PA | — | Dec 21 | [Apply ↗](https://coawp.com/go/6b6743d2-4789-4aa7-882d-8fccb8739577?from=github-us-all) |
@@ -999,12 +1003,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Intel** | Facilities Services Undergraduate, Intern | Phoenix, AZ | Winter, Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/73c18288-c29f-4f79-a485-880f84a436ec?from=github-us-all) |
 | **Invenergy** | Applied AI – Enterprise Analytics & AI, Intern | Chicago, IL | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/46898bdf-ee2e-4278-b32a-e592cf80489a?from=github-us-all) |
 | ↳ | Data Engineering – Operations Engineering, Intern | Chicago, IL | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/72b270e3-f78c-4d87-ac35-73882a953989?from=github-us-all) |
-| **Invesco** | Early Career – Engineering, Intern | Atlanta, GA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/90612b6a-7a93-4e90-82e2-f98b8e9c2f63?from=github-us-all) |
-| **Investure** | Software Engineer, Intern | Charlottesville, VA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/38c3e602-f95a-4371-9ef0-41b9db46d4d8?from=github-us-all) |
-| **John Deere** | Facilities Engineer, Student | Waterloo, IA | — | Dec 17 | [Apply ↗](https://coawp.com/go/20162ca7-2b95-48f8-84a9-3b448b6257f7?from=github-us-all) |
-| ↳ | Quality, Student | Ankeny, IA | — | Dec 17 | [Apply ↗](https://coawp.com/go/f2ebee59-75e5-4af9-a78b-ed0540cdd09c?from=github-us-all) |
 
-**[View 8,680 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,684 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
