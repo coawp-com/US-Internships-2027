@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,055 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,049 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 8 of 322 added in the past 7 days</sub>
+<sub>The newest 8 of 321 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,17 +25,17 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,465 | 62 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,045 | 118 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,356 | 78 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 930 | 13 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 737 | 36 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,462 | 62 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,044 | 118 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,354 | 78 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 931 | 13 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 737 | 35 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,199 of 10,055</sub>
+<sub>The newest 1,199 of 10,049</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -76,7 +76,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Construction Program, Intern | [Provo, UT](https://coawp.com/go/4946c0b9-f815-4108-8598-d2b3d9b037b9?from=github-us-all)<br>[Washington, DC](https://coawp.com/go/70d8f92d-9191-4ced-ac35-546a02dc25f8?from=github-us-all)<br>[Coeur d'Alene, ID](https://coawp.com/go/fb774f67-7aa0-4f4f-9db7-1dbc1f13207a?from=github-us-all)<br><sub>Remote</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/4946c0b9-f815-4108-8598-d2b3d9b037b9?from=github-us-all) |
 | **Ramboll** | Environment & Health, Intern | [Hartford, CT](https://coawp.com/go/f2f656f1-607c-4c5e-9c6f-92216266a151?from=github-us-all)<br>[New York City, NY](https://coawp.com/go/bfa2f3ce-dd13-4664-b77a-2f0cef84d325?from=github-us-all)<br>[Westford, MA](https://coawp.com/go/b515c663-abc1-4fe8-874e-a1ed72d22d92?from=github-us-all)<br>[Princeton, NJ](https://coawp.com/go/33fdb22c-818e-4481-824e-c467d40c0686?from=github-us-all)<br><sub>[+2 more postings](https://coawp.com/?near=5128581&radius=country&company=ramboll&q=%22Environment%20%26%20Health%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/f2f656f1-607c-4c5e-9c6f-92216266a151?from=github-us-all) |
 | **VAST** | Space Food Systems, Intern | Long Beach, CA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/06f57b41-96a0-4d49-b598-d366de91d59a?from=github-us-all) |
-| **Ascension** | Registered Nurse, Intern | Hoffman Estates, IL | — | Dec 28 | [Apply ↗](https://coawp.com/go/13ca7181-1ca9-4985-9d26-ef28cf1dd838?from=github-us-all) |
 | **Clera** | Operations, Intern | United States<br><sub>Remote</sub> | 3 months | Dec 28 | [Apply ↗](https://coawp.com/go/a297ef7f-c0bb-4f6c-9cc6-4e9db78c4ce0?from=github-us-all) |
 | **The Voleon Group** | Operations Associate, Intern | Berkeley, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/54db3d98-6808-4ac6-b066-e1955b5048f0?from=github-us-all) |
 | **Kuvare** | Investment Operations, Intern | Rosemont, IL | — | Dec 28 | [Apply ↗](https://coawp.com/go/6f222ff2-2bd3-47af-a3a7-126cf596ee81?from=github-us-all) |
@@ -974,8 +973,9 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | DIY Campaign Coordinator, Intern | Milpitas, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/a9f067a7-d2ec-4357-84cc-dbee8226b5b2?from=github-us-all) |
 | ↳ | Document Control, Intern | Milpitas, CA | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/13fa1001-8136-4da2-ac4a-9c17f75ec0f1?from=github-us-all) |
 | ↳ | E-commerce Data Analytics, Intern | Milpitas, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/3b21aeed-6bb3-4028-a019-0cdaea67061a?from=github-us-all) |
+| ↳ | Esports Partnerships, Intern | United States<br><sub>Remote</sub> | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/c5c2cb9a-4323-453d-8292-dc34a8263242?from=github-us-all) |
 
-**[View 8,856 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,850 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
