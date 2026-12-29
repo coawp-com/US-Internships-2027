@@ -2,21 +2,21 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,145 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,147 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 334 added in the past 7 days</sub>
+<sub>The newest 5 of 336 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Marriott International** | High School Work Study, Student | Aurora, CO | — | Dec 29 | [Apply ↗](https://coawp.com/go/0cb395b4-999d-4347-b061-cb6f15ded5ff?from=github-us-all) |
 | **Tools for Humanity** | CARES, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/056f1f6f-e188-45ee-bd39-df6301d65b81?from=github-us-all) |
 | ↳ | Digital Forensics Aide, Student | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/4da09e6e-5e76-4b96-bc4a-5a5ed4a69641?from=github-us-all) |
 | **Expeditors** | Business Operations, Intern | Hawthorne, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/af52f957-02d2-425f-b819-24456732a419?from=github-us-all) |
 | **Black & Veatch** | Safety – Field, Intern | Kansas | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/6ba0bf8d-761b-4f27-a252-4f7318eba328?from=github-us-all) |
-| ↳ | Structural Engineer – Substation, Intern | [Cary, NC](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-all)<br>[Greenwood Village, CO](https://coawp.com/go/cdfe415c-bed4-4535-9c06-e71d2456bd88?from=github-us-all) | — | Dec 28 | [Apply ↗](https://coawp.com/go/2e17a8cd-1cef-460a-b947-6b0bb8b8b12b?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,475 | 63 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,054 | 119 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,055 | 120 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,369 | 79 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 958 | 22 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 739 | 35 |
@@ -35,10 +35,11 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,200 of 10,145</sub>
+<sub>The newest 1,201 of 10,147</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Marriott International** | High School Work Study, Student | Aurora, CO | — | Dec 29 | [Apply ↗](https://coawp.com/go/0cb395b4-999d-4347-b061-cb6f15ded5ff?from=github-us-all) |
 | **Tools for Humanity** | CARES, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/056f1f6f-e188-45ee-bd39-df6301d65b81?from=github-us-all) |
 | ↳ | Digital Forensics Aide, Student | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/4da09e6e-5e76-4b96-bc4a-5a5ed4a69641?from=github-us-all) |
 | **Expeditors** | Business Operations, Intern | Hawthorne, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/af52f957-02d2-425f-b819-24456732a419?from=github-us-all) |
@@ -123,6 +124,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Manhattan Associates** | CXO, Co-op | Atlanta, GA | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/887f8a30-6065-49d5-9b7f-618d9b3af60c?from=github-us-all) |
 | **National Laboratory of the Rockies** | Post Undergraduate – Chemistry, Intern | Golden, CO | 12 months | Dec 27 | [Apply ↗](https://coawp.com/go/7b447aa2-2c5f-438b-b51e-b71ece51867e?from=github-us-all) |
 | **Symbotic** | Robot Perception, Intern | Wilmington, MA | Summer 2027<br><sub>4 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/7ab5766f-7ad4-4b07-9a14-76347b079058?from=github-us-all) |
+| **Teledyne** | College Technical, Intern | Woodridge, IL | — | Dec 27 | [Apply ↗](https://coawp.com/go/9940febc-0808-4742-a8f7-9b9415d6a9a1?from=github-us-all) |
 | **Trinzic** | Software Application Developer – GOES-R Series, Intern | United States<br>Silver Spring, MD | — | Dec 27 | [Apply ↗](https://coawp.com/go/c5d50e42-4f02-4c6c-a373-19b1edfdd12b?from=github-us-all) |
 | ↳ | Software Application Developer, Intern | Silver Spring, MD<br>United States | — | Dec 27 | [Apply ↗](https://coawp.com/go/f4f7ea71-e2fd-4bd0-95c0-fd5e3e5d5b9e?from=github-us-all) |
 | **Powell Industries** | Mechanical Engineering, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/ca2cecfd-657e-4208-972c-975b529cfa5b?from=github-us-all) |
@@ -974,9 +976,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Marriott International** | Food & Beverage, Co-op | Scottsdale, AZ<br>Phoenix, AZ | 6 months | Dec 18 | [Apply ↗](https://coawp.com/go/29352eb6-c8b9-4a7d-b55c-f4cdd29e9a32?from=github-us-all) |
 | **Community Health Systems** | Nurse – Neuro Med/​Surg Nights, Intern | Naples, FL | — | Dec 18 | [Apply ↗](https://coawp.com/go/aeacd1ac-3da5-4e9b-a146-57d804508e99?from=github-us-all) |
 | ↳ | Nurse – Neuro Med/​Surg, Intern | Naples, FL | — | Dec 18 | [Apply ↗](https://coawp.com/go/03b45a16-82c5-4ec4-bbec-6a2121afe7c8?from=github-us-all) |
-| **GM Financial** | Data Engineer, Intern | Fort Worth, TX<br><sub>Hybrid</sub> | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/de77c982-6580-420d-8ccf-cc6428b645de?from=github-us-all) |
 
-**[View 8,945 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 8,946 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
