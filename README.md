@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,558 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,559 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 374 added in the past 7 days</sub>
+<sub>The newest 5 of 375 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,599 | 68 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,168 | 137 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,445 | 82 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,446 | 83 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 974 | 34 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 791 | 37 |
 
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,221 of 10,558</sub>
+<sub>The newest 1,222 of 10,559</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -53,7 +53,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Engineering, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/082d1c9c-0858-4689-bad8-66a81dca0e01?from=github-us-all) |
 | ↳ | Opertaions, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/36a4d558-66a2-4e5f-9848-455b37712b7e?from=github-us-all) |
 | **Cintas** | First Aid and Safety, Intern | [Salt Lake City, UT](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-all)<br>[Dayton, OH](https://coawp.com/go/04c125ec-37d3-4744-a797-ca6bdeea1d64?from=github-us-all)<br>[Houston, TX](https://coawp.com/go/6bf1c548-a0cc-4e42-b13e-737dd2696985?from=github-us-all)<br>[Phoenix, AZ](https://coawp.com/go/011c9621-0b56-4a2a-ac5b-62a58ee6cbd1?from=github-us-all)<br><sub>[+6 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22First%20Aid%20and%20Safety%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-all) |
-| ↳ | Intern | [Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-all)<br>[Knoxville, TN](https://coawp.com/go/116e0560-c18e-4fb4-8a62-ebddea1243cc?from=github-us-all)<br>[West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-all)<br>[Evansville, IN](https://coawp.com/go/31142f89-5c72-4e34-b88f-c795ae40faa7?from=github-us-all)<br><sub>[+78 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-all) |
+| ↳ | Intern | [Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-all)<br>[Atlanta, GA](https://coawp.com/go/0ff147b1-8ebc-4cfc-a20f-ad3ec4160915?from=github-us-all)<br>[Knoxville, TN](https://coawp.com/go/116e0560-c18e-4fb4-8a62-ebddea1243cc?from=github-us-all)<br>[West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-all)<br><sub>[+79 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-all) |
 | ↳ | Operations, Intern | Green Bay, WI | — | Dec 29 | [Apply ↗](https://coawp.com/go/f6a093a7-8658-4a3f-8964-2dcbbf7c1fd6?from=github-us-all) |
 | ↳ | Part-Time, Intern | Conshohocken, PA | — | Dec 29 | [Apply ↗](https://coawp.com/go/4ab4825c-b3b5-4922-82e8-f85d32290185?from=github-us-all) |
 | **Grainger** | Applied Machine Learning, Intern | Chicago, IL | — | Dec 29 | [Apply ↗](https://coawp.com/go/e9b37481-d039-48fd-8025-6cac7763dde6?from=github-us-all) |
