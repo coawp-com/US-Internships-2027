@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,577 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,579 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 379 added in the past 7 days</sub>
+<sub>The newest 5 of 381 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,610 | 69 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,169 | 139 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,171 | 141 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,448 | 84 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 977 | 34 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 791 | 37 |
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,223 of 10,577</sub>
+<sub>The newest 1,223 of 10,579</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -248,6 +248,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Trinzic** | Software Application Developer – GOES-R Series, Intern | United States<br>Silver Spring, MD | — | Dec 27 | [Apply ↗](https://coawp.com/go/c5d50e42-4f02-4c6c-a373-19b1edfdd12b?from=github-us-all) |
 | ↳ | Software Application Developer, Intern | Silver Spring, MD<br>United States | — | Dec 27 | [Apply ↗](https://coawp.com/go/f4f7ea71-e2fd-4bd0-95c0-fd5e3e5d5b9e?from=github-us-all) |
 | **TTM Technologies** | Mechanical Engineering, Intern | [Syracuse, NY](https://coawp.com/go/5858b34a-66a0-46b2-bc63-30d4e4e5d066?from=github-us-all)<br>[Farmingdale, NY](https://coawp.com/go/b02092eb-86db-4bea-8efe-59fbdb38f548?from=github-us-all)<br>[Chippewa Falls, WI](https://coawp.com/go/884cdad5-5cf4-4d1f-8fa3-a36608f6c27d?from=github-us-all)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&company=ttm-technologies&q=%22Mechanical%20Engineering%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/5858b34a-66a0-46b2-bc63-30d4e4e5d066?from=github-us-all) |
+| **Vistra** | Nuclear Major Projects, Intern | Glen Rose, TX | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/7a0b35de-39d3-4389-8fd6-5ad9aa5afdbe?from=github-us-all) |
+| ↳ | Undergrad Electrical Engineering, Intern | Tatum, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/e70f2061-8d38-49c1-b8a7-4d7ee14036c5?from=github-us-all) |
 | **Walmart** | Pharmacy Pre-Grad, Intern | [United States](https://coawp.com/go/78de0c3e-5e33-45f7-a79c-ec16159e149e?from=github-us-all)<br>[Hewitt, TX](https://coawp.com/go/7a750992-5299-4dfb-a078-279291e19684?from=github-us-all)<br>[Watseka, IL](https://coawp.com/go/7e047c14-f9c0-46a4-9430-9fd3e3f42bf1?from=github-us-all)<br>[Bourbonnais, IL](https://coawp.com/go/86712506-c3df-4e52-aa10-27e6d8704a2d?from=github-us-all)<br><sub>[+17 more postings](https://coawp.com/?near=5128581&radius=country&company=walmart&q=%22Pharmacy%20Pre-Grad%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/78de0c3e-5e33-45f7-a79c-ec16159e149e?from=github-us-all) |
 | **Workday** | UX Designer, Intern | Pleasanton, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 or 6 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/f7e6d374-3f27-47d8-896d-90cfdbd09d92?from=github-us-all) |
 | **Clera** | Product Engineer – Mobile, Intern | United States | — | Dec 27 | [Apply ↗](https://coawp.com/go/ef450bae-30e4-4ff8-881d-f743d1248f94?from=github-us-all) |
@@ -981,10 +983,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Exowatt** | Physical Systems & AI, Intern | Austin, TX<br>Miami, FL | Spring 2027 | Dec 19 | [Apply ↗](https://coawp.com/go/c050bade-9837-46f7-a4cf-be5a7f3715b6?from=github-us-all) |
 | **Tools for Humanity** | College Aide – Employee Relations, Intern | New York City, NY | — | Dec 19 | [Apply ↗](https://coawp.com/go/5624b807-e2f7-4c9c-930c-868cbbf872cc?from=github-us-all) |
 | ↳ | Census Field, Intern | New York City, NY | — | Dec 19 | [Apply ↗](https://coawp.com/go/803a85df-8ea2-4e8e-9ba3-7ff85e6ba3f2?from=github-us-all) |
-| **Investment Company Institute** | Government Affairs, Intern | Washington, DC | Summer 2027 | Dec 19 | [Apply ↗](https://coawp.com/go/411409f9-45d5-45ac-b12f-47e9110bfc19?from=github-us-all) |
-| **Providence** | Nursing Assistant, Student | Valdez, AK | — | Dec 18 | [Apply ↗](https://coawp.com/go/c73c92af-f0be-4ca6-b436-3373d6d0f674?from=github-us-all) |
 
-**[View 9,354 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,356 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
