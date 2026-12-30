@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,444 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,451 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 350 added in the past 7 days</sub>
+<sub>The newest 5 of 351 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,17 +25,17 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,547 | 65 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,136 | 135 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,424 | 70 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 977 | 33 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,556 | 65 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,133 | 135 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,426 | 71 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 976 | 33 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 783 | 33 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,226 of 10,444</sub>
+<sub>The newest 1,226 of 10,451</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -123,6 +123,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Torch Technologies** | Signal Injection Engineering, Intern | Redstone Arsenal, AL | — | Dec 28 | [Apply ↗](https://coawp.com/go/8a6ba8ad-936b-4b81-b96b-bf4d1b4d0167?from=github-us-all) |
 | **TSC** | Computer Engineering, Intern | Plymouth, MA | — | Dec 28 | [Apply ↗](https://coawp.com/go/659e49b6-db38-4ce1-94ec-c5bee4b12334?from=github-us-all) |
 | ↳ | Hardware Engineering, Intern | Plymouth, MA | — | Dec 28 | [Apply ↗](https://coawp.com/go/f0adedfd-832e-4d73-ae2a-c912f0e30679?from=github-us-all) |
+| **TTM Technologies** | Supply Chain, Intern | Syracuse, NY | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/58a4d5bb-bdcb-48bf-bea1-e26f17857c2e?from=github-us-all) |
 | **Walmart** | Optometrist Pre-Grad, Intern | Mart, TX | — | Dec 28 | [Apply ↗](https://coawp.com/go/7f6bbb16-33ec-413a-8c31-0135b880c51b?from=github-us-all) |
 | ↳ | Optometrist Pre-Grad, Intern | United States | — | Dec 28 | [Apply ↗](https://coawp.com/go/ffa97181-b30c-485a-88a7-41cfbdaf93c4?from=github-us-all) |
 | **Westinghouse Electric** | Configuration Management Engineering, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/ba9645d8-ff68-48f2-90b0-1fef4fdd267c?from=github-us-all) |
@@ -982,9 +983,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Brand Strategy, Intern | [Beverly Hills, CA](https://coawp.com/go/345feeee-d151-49ae-aa6d-3f969ed7c1df?from=github-us-all)<br>[New York City, NY](https://coawp.com/go/fc4c6d45-a1b9-429b-82be-bd9304fcd808?from=github-us-all) | — | Dec 18 | [Apply ↗](https://coawp.com/go/345feeee-d151-49ae-aa6d-3f969ed7c1df?from=github-us-all) |
 | ↳ | Business Affairs, Intern | [New York City, NY](https://coawp.com/go/9674271b-2484-4b51-a4ba-9b474fdc8d12?from=github-us-all)<br>[Beverly Hills, CA](https://coawp.com/go/dbd8a30f-abf3-4efb-9bb5-0ec48c33e7b0?from=github-us-all) | — | Dec 18 | [Apply ↗](https://coawp.com/go/9674271b-2484-4b51-a4ba-9b474fdc8d12?from=github-us-all) |
 | ↳ | Digital Marketing, Intern | Beverly Hills, CA | — | Dec 18 | [Apply ↗](https://coawp.com/go/e627a06e-e30b-4063-b5b4-e79c34df0795?from=github-us-all) |
-| ↳ | Digital, Intern | Beverly Hills, CA | — | Dec 18 | [Apply ↗](https://coawp.com/go/8d861cca-13d9-432c-8c30-a8428b277e24?from=github-us-all) |
 
-**[View 9,218 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,225 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
