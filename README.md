@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,330 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,331 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,529 | 78 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,086 | 152 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,412 | 93 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,413 | 93 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 969 | 34 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 767 | 42 |
 
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,226 of 10,330</sub>
+<sub>The newest 1,224 of 10,331</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -416,6 +416,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Programs Undergraduate, Intern | New York City, NY | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/a7b69aad-0780-48d7-9dd4-938f0e8b34ff?from=github-us-all) |
 | **Cigna Group** | Operations Leadership Development Program (OLDP), Intern | Bloomfield, CT | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/56560a3b-8a75-4250-a75e-0eb18829a6ae?from=github-us-all) |
 | **Cincinnati Children’s Hospital and Medical Center** | Student | Burnet, TX | — | Dec 22 | [Apply ↗](https://coawp.com/go/8de33edd-83c2-44be-9c3d-bc207b01f099?from=github-us-all) |
+| **Circle K** | Human Resources/​Recruiting, Intern | United States | — | Dec 22 | [Apply ↗](https://coawp.com/go/fcb66f89-3e8b-496e-84f0-262e7469446b?from=github-us-all) |
 | **CoxHealth** | Surgical Technologist Extern, Intern | Springfield, MO | — | Dec 22 | [Apply ↗](https://coawp.com/go/9aeb6676-df98-4ca8-bbfc-72c1e51a626d?from=github-us-all) |
 | ↳ | Surgical Technologist, Intern | [Springfield, MO](https://coawp.com/go/429085e2-958d-41df-9950-31bffb0787e7?from=github-us-all)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&company=coxhealth&q=%22Surgical%20Technologist%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 22 | [Apply ↗](https://coawp.com/go/429085e2-958d-41df-9950-31bffb0787e7?from=github-us-all) |
 | **Crane** | Mechanical Designer, Intern | Lynnwood, WA | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/9f21203a-be8c-4f94-9f0e-acc84b223199?from=github-us-all) |
@@ -981,9 +982,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Milwaukee Bucks** | Ticket Operations, Intern | Milwaukee, WI | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/6a3f5fb2-7aa6-4b8b-a6cd-dbae77977237?from=github-us-all) |
 | **Goldman Sachs** | Returnship Program – Internal Audit, Technology Audit, Intern | New York City, NY | — | Dec 18 | [Apply ↗](https://coawp.com/go/da55bb85-04d5-46c8-839f-e29edffa0555?from=github-us-all) |
 | **Crusoe** | Procurement – Strategic Sourcing, Intern | Denver, CO | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/0740eb20-375e-4b3b-906f-c84c60977bea?from=github-us-all) |
-| **BGE** | Land/​Site Development, Intern | [Frisco, TX](https://coawp.com/go/03f6cf5e-f402-4745-a1c7-d62790d383f9?from=github-us-all)<br>[Nashville, TN](https://coawp.com/go/11ca6852-0739-491b-9d63-c5adf0fc0144?from=github-us-all)<br>[Kennesaw, GA](https://coawp.com/go/95e6a0ac-9ba4-48af-88f2-a885666a803a?from=github-us-all) | — | Dec 18 | [Apply ↗](https://coawp.com/go/03f6cf5e-f402-4745-a1c7-d62790d383f9?from=github-us-all) |
 
-**[View 9,104 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,107 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
