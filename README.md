@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,556 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,557 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 364 added in the past 7 days</sub>
+<sub>The newest 5 of 365 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,599 | 67 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,600 | 68 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,168 | 135 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,445 | 81 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 976 | 34 |
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,222 of 10,556</sub>
+<sub>The newest 1,222 of 10,557</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -223,6 +223,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Associate Engineer Systems /​ Engineer Systems, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+3 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/2a2d1774-76e6-403f-8893-a4695d76469f?from=github-us-all) |
 | ↳ | Engineer Systems Modeling Simulation, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+4 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/428f6926-71da-459a-a198-081244782b2a?from=github-us-all) |
 | ↳ | Logistics Management Analyst, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+3 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/8e0f38e4-eddc-45c1-ad14-3d41afa06cf3?from=github-us-all) |
+| **NVIDIA** | Physical AI Technical Marketing Engineering, Intern | Santa Clara, CA | Fall 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/87206d5e-47a2-4f34-820b-00655b04ac02?from=github-us-all) |
 | **Parsons** | Process Improvement, Intern | Huntsville, AL | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/02b1320b-fa8d-4791-808c-ef03ccc3453b?from=github-us-all) |
 | **PCL Construction** | Engineering/​Technical, Intern | Orlando, FL | Summer 2027<br><sub>4 or 8 months</sub> | Dec 27 | [Apply ↗](https://coawp.com/go/4a76253e-6848-4b99-8298-4b9174c79f57?from=github-us-all) |
 | **Proofpoint** | Corporate Communications, Intern | Sunnyvale, CA | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/d17b9870-4e8d-4f45-87d6-830be40e0137?from=github-us-all) |
@@ -981,9 +982,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **IJM** | CEO's Office, Intern | Virginia | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/c136534f-9656-4c72-8613-065cac79b5bd?from=github-us-all) |
 | ↳ | Creative Design, Intern | United States<br>Virginia | Summer 2027<br><sub>2 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/cf5cd908-b163-4ad9-b6f0-b7aadfc43156?from=github-us-all) |
 | ↳ | Employee Experience & Events, Intern | United States<br>Virginia | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/ada195f6-3810-4df8-a423-eb317137f418?from=github-us-all) |
-| ↳ | Fundraising Strategy & Operations, Intern | United States<br>Virginia | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/9c12f566-adaa-431c-8e32-7e47cc4266dc?from=github-us-all) |
 
-**[View 9,334 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,335 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
