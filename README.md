@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,878 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,879 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 441 added in the past 7 days</sub>
+<sub>The newest 6 of 442 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,649 | 72 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,217 | 130 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,598 | 113 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,599 | 114 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,019 | 51 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 806 | 57 |
 
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,220 of 10,878</sub>
+<sub>The newest 1,221 of 10,879</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -46,7 +46,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **KPFF Consulting Engineers** | Structural Engineering, Intern | Long Beach, CA | — | Dec 30 | [Apply ↗](https://coawp.com/go/073fa726-8e1c-4daa-9ec9-e2bf8441b79d?from=github-us-all) |
 | **Microsoft** | Research – Large Language Model Foundations, Intern | Redmond, WA | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/4fc6005d-d281-47ab-959a-ee147db67a31?from=github-us-all) |
 | **Celestica** | Development Engineer, Intern | [San Jose, CA](https://coawp.com/go/779b700b-4146-4bf2-8693-996682956138?from=github-us-all)<br>[Austin, TX](https://coawp.com/go/08556a46-8cfa-4dae-a789-a9fa3043130e?from=github-us-all) | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/779b700b-4146-4bf2-8693-996682956138?from=github-us-all) |
-| **Cintas** | Intern | [Compton, CA](https://coawp.com/go/2d689bfb-622e-44f6-98c9-b03a8e2f9656?from=github-us-all)<br>[Louisville, KY](https://coawp.com/go/ab3b9930-b52e-4842-9c04-75ad03930825?from=github-us-all)<br>[Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-all)<br>[Atlanta, GA](https://coawp.com/go/0ff147b1-8ebc-4cfc-a20f-ad3ec4160915?from=github-us-all)<br><sub>[+79 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/2d689bfb-622e-44f6-98c9-b03a8e2f9656?from=github-us-all) |
+| **Cintas** | Intern | [Compton, CA](https://coawp.com/go/2d689bfb-622e-44f6-98c9-b03a8e2f9656?from=github-us-all)<br>[Louisville, KY](https://coawp.com/go/ab3b9930-b52e-4842-9c04-75ad03930825?from=github-us-all)<br>[Emmaus, PA](https://coawp.com/go/c949e0af-7ece-4fe0-966f-6ed74de403b4?from=github-us-all)<br>[Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-all)<br><sub>[+80 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/2d689bfb-622e-44f6-98c9-b03a8e2f9656?from=github-us-all) |
 | **Instructional ABA Consultants** | Behavior Technician (RBT), Intern | [Naperville, IL](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-all)<br>[Des Plaines, IL](https://coawp.com/go/acacaabd-bca7-43c2-8ccb-5c3cdc37e0cd?from=github-us-all) | 6 months | Dec 30 | [Apply ↗](https://coawp.com/go/3afd7de2-409c-480c-952f-b13761b3e837?from=github-us-all) |
 | ↳ | Behavior Technician (RBT), Intern | Oak Lawn, IL | — | Dec 30 | [Apply ↗](https://coawp.com/go/9a0ce8d2-c702-42a5-99cf-dcea7d4c9cdc?from=github-us-all) |
 | **Kiewit** | Field/​Office Engineer – Eastern District, Intern | Woodcliff Lake, NJ | Summer 2027<br><sub>4 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/47882426-f021-4751-8bb1-6f0827a3e580?from=github-us-all) |
