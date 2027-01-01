@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,779 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,780 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 544 added in the past 7 days</sub>
+<sub>The newest 5 of 545 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -29,13 +29,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,181 | 139 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,566 | 131 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,046 | 109 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 810 | 70 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 811 | 71 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,240 of 10,779</sub>
+<sub>The newest 1,240 of 10,780</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -193,6 +193,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | MBA, Intern | Fremont, CA | — | Dec 29 | [Apply ↗](https://coawp.com/go/e131e209-3a3b-43dd-9462-284729b7067e?from=github-us-all) |
 | **Rocket Companies** | NFX Philanthropic, Intern | Detroit, MI | Summer, Fall 2027<br><sub>8 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/8c39b647-2fcb-43c4-a4f5-135a9f5ebd48?from=github-us-all) |
 | **Saint Luke's** | Nursing – Medical Intermediate, Intern | Kansas City, MO | — | Dec 29 | [Apply ↗](https://coawp.com/go/bbb3507e-030a-41b6-ace0-aa0e582c307c?from=github-us-all) |
+| ↳ | Nursing – Orthopedics, Intern | Kansas City, MO | — | Dec 29 | [Apply ↗](https://coawp.com/go/56f4c07b-5863-48af-9d08-a5096149d1b6?from=github-us-all) |
 | **Santander** | Investment Banking Summer Analyst Program | San Francisco, CA | Summer 2028 | Dec 29 | [Apply ↗](https://coawp.com/go/79fa67c7-c0f6-4742-bbc6-99979716d619?from=github-us-all) |
 | **Simplot** | People Services – HR Analytics, Intern | Boise, ID | Winter, Fall 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/f2adaeb0-65d4-412e-8efe-1b284b562a01?from=github-us-all) |
 | **STV** | Civil Engineering, Intern | [Boston, MA](https://coawp.com/go/0e19f1d8-42ea-4083-86fa-dab3ca7d8844?from=github-us-all)<br>[Bryan, TX](https://coawp.com/go/61d1e168-4e12-4767-8272-02ae82264b2e?from=github-us-all) | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/0e19f1d8-42ea-4083-86fa-dab3ca7d8844?from=github-us-all) |
@@ -950,9 +951,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Howmet Aerospace** | Human Resources, Intern | La Porte, IN | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/187722e4-fd3a-4ef9-a507-c98bdfe3b599?from=github-us-all) |
 | ↳ | Continuous Improvement, Intern | La Porte, IN | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/6127bc49-a802-4dbe-b72b-f2d9583dc856?from=github-us-all) |
 | **Element Biosciences** | Sales Operations, Intern | San Diego, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/2c94ac28-c23d-47de-857c-96eda5513ab5?from=github-us-all) |
-| **Lucid Motors** | AME – Logistics Engineering, Intern | Phoenix, AZ | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1dc9d2a1-be6b-4351-89fe-ba3f2e7df913?from=github-us-all) |
 
-**[View 9,539 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,540 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
