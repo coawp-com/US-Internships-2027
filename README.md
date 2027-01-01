@@ -2,21 +2,21 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,824 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,828 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 502 added in the past 7 days</sub>
+<sub>The newest 7 of 505 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Goldman Sachs** | Global Investment Research Summer Analyst – Equity Research | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/6854f18c-9c8c-4536-bc2f-853a9139df7b?from=github-us-all) |
-| ↳ | Investment Banking Summer Analyst | [Los Angeles, CA](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all)<br>[San Francisco, CA](https://coawp.com/go/dc7b473b-c276-4a82-b5a4-4581d461714f?from=github-us-all) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all) |
+| **Goldman Sachs** | Global Investment Research – Macro Research Summer Analyst | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/42ca2ae2-a24d-487b-9a63-21ffe08f8a3d?from=github-us-all) |
+| ↳ | Global Investment Research Summer Analyst – Equity Research | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/6854f18c-9c8c-4536-bc2f-853a9139df7b?from=github-us-all) |
+| ↳ | Investment Banking Summer Analyst | [Los Angeles, CA](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all)<br>[Houston, TX](https://coawp.com/go/d6675fc6-ce32-4fea-b8bc-69afc750d0cc?from=github-us-all)<br>[San Francisco, CA](https://coawp.com/go/dc7b473b-c276-4a82-b5a4-4581d461714f?from=github-us-all) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all) |
 | ↳ | Investment Banking Summer Analyst – Classic | Chicago, IL | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/658cb2dd-0a27-45eb-b14c-9bf1f0e53dfe?from=github-us-all) |
 | ↳ | Investment Banking Summer Analyst – Emerging Markets LatAm | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/7a28a238-b858-46d6-bba8-4eb166f90eba?from=github-us-all) |
-| ↳ | Investment Banking, Classic Summer Analyst | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/8993b01c-4bb4-44a7-b9a7-bdb806e05cac?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -26,21 +26,22 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,619 | 71 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,197 | 134 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,198 | 134 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,579 | 114 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,048 | 101 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,051 | 104 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 805 | 64 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,228 of 10,824</sub>
+<sub>The newest 1,228 of 10,828</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Goldman Sachs** | Global Investment Research Summer Analyst – Equity Research | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/6854f18c-9c8c-4536-bc2f-853a9139df7b?from=github-us-all) |
-| ↳ | Investment Banking Summer Analyst | [Los Angeles, CA](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all)<br>[San Francisco, CA](https://coawp.com/go/dc7b473b-c276-4a82-b5a4-4581d461714f?from=github-us-all) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all) |
+| **Goldman Sachs** | Global Investment Research – Macro Research Summer Analyst | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/42ca2ae2-a24d-487b-9a63-21ffe08f8a3d?from=github-us-all) |
+| ↳ | Global Investment Research Summer Analyst – Equity Research | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/6854f18c-9c8c-4536-bc2f-853a9139df7b?from=github-us-all) |
+| ↳ | Investment Banking Summer Analyst | [Los Angeles, CA](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all)<br>[Houston, TX](https://coawp.com/go/d6675fc6-ce32-4fea-b8bc-69afc750d0cc?from=github-us-all)<br>[San Francisco, CA](https://coawp.com/go/dc7b473b-c276-4a82-b5a4-4581d461714f?from=github-us-all) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-all) |
 | ↳ | Investment Banking Summer Analyst – Classic | Chicago, IL | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/658cb2dd-0a27-45eb-b14c-9bf1f0e53dfe?from=github-us-all) |
 | ↳ | Investment Banking Summer Analyst – Emerging Markets LatAm | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/7a28a238-b858-46d6-bba8-4eb166f90eba?from=github-us-all) |
 | ↳ | Investment Banking, Classic Summer Analyst | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/8993b01c-4bb4-44a7-b9a7-bdb806e05cac?from=github-us-all) |
@@ -52,7 +53,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Summer Analyst – Asset & Wealth Management | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/58ea6ebc-df48-44e4-8070-df58c8556ecd?from=github-us-all) |
 | ↳ | Summer Analyst – Asset & Wealth Management | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/ddc7aa64-689f-474e-b7fb-0d1827c13318?from=github-us-all) |
 | ↳ | Summer Analyst – Asset & Wealth Management, Financial Planning | Detroit, MI | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/46f88e49-637a-40e4-ad57-2dd0ecaa596c?from=github-us-all) |
-| ↳ | Summer Analyst – Asset & Wealth Management, Financial Planning | Atlanta, GA | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/fb155d43-0d45-4092-ae9b-33ece8874681?from=github-us-all) |
+| ↳ | Summer Analyst – Asset & Wealth Management, Financial Planning | [Atlanta, GA](https://coawp.com/go/fb155d43-0d45-4092-ae9b-33ece8874681?from=github-us-all)<br>[Albany, NY](https://coawp.com/go/fea1ab3f-2b2c-4c54-89ac-7132a1554acb?from=github-us-all) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/fb155d43-0d45-4092-ae9b-33ece8874681?from=github-us-all) |
 | ↳ | Summer Analyst – Asset & Wealth Management, Intern | Deerfield, IL | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/1bb88360-b041-4c66-9962-6c9e9bc68391?from=github-us-all) |
 | ↳ | Summer Analyst – Asset & Wealth Management, Marketing | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/b86530aa-3920-4a2e-b243-b26c53cc8b3b?from=github-us-all) |
 | ↳ | Summer Analyst – Executive Office | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/aefe74b8-6155-44fe-94ec-3801908f8b1c?from=github-us-all) |
@@ -947,11 +948,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **The Wonderful Company** | Education – High School Success, Intern | Shafter, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/f0f2bb0c-e876-4110-9fb7-6c325925eaad?from=github-us-all) |
 | **Tapestry Energy** | AI PhD Resident – Grid Planning & Expansion, Intern | Mountain View, CA | 6 months | Dec 21 | [Apply ↗](https://coawp.com/go/3fc167f7-757e-4f1d-a7d5-90884ec47655?from=github-us-all) |
 | **The Wonderful Company** | Family Wellness, Intern<br><sub>Requires Spanish</sub> | Lost Hills, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/e6795e35-cf88-4a10-b93c-222faf9fee62?from=github-us-all) |
-| **Arcadis** | Water Engineer, Intern | Wakefield, MA<br><sub>Hybrid</sub> | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/b9550865-a7d8-4a90-a8c1-f9df6ad4f87c?from=github-us-all) |
-| **Cummins** | Svc, Student | Ohio<br><sub>Hybrid</sub> | — | Dec 21 | [Apply ↗](https://coawp.com/go/e8b43d9e-b437-40cd-9890-c69a759c9075?from=github-us-all) |
-| **BGE** | Hydrology and Hydraulics, Intern | Houston, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/6d006298-0ac2-4d70-9e8f-623b736833cf?from=github-us-all) |
 
-**[View 9,596 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,600 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
