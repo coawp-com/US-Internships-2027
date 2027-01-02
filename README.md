@@ -2,21 +2,21 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,794 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,795 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 538 added in the past 7 days</sub>
+<sub>The newest 5 of 539 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Relling** | Manufacturing Engineering, Intern | San Francisco, CA | 3 or 4 months | Jan 2 | [Apply ↗](https://coawp.com/go/c3ab8693-bbf0-4de6-a29a-267566885d1a?from=github-us-all) |
 | **Hormel Foods** | Live Production – Feedmill, Intern | Atwater, MN<br>Barron, WI<br><sub>+1 more</sub> | Summer 2027 | Jan 1 | [Apply ↗](https://coawp.com/go/ae2c039c-eae8-46dc-9366-df67da29a7be?from=github-us-all) |
 | **Mayo Clinic** | Graduate MSRF, Intern | Rochester, MN | Summer 2027<br><sub>12 months</sub> | Jan 1 | [Apply ↗](https://coawp.com/go/414635de-4dc0-44f7-8095-d6546579718a?from=github-us-all) |
 | **Clera** | Growth & Marketing, Intern | San Francisco, CA | — | Jan 1 | [Apply ↗](https://coawp.com/go/c8e037c0-e676-44f1-abe2-6ae1012ba024?from=github-us-all) |
 | **City of New York** | College Aide, Student | New York City, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/6ebd9229-61a5-45a1-b12f-a294f237f125?from=github-us-all) |
-| ↳ | Correspondence, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/efde3e98-85e7-4a4f-9ea9-facb76846f54?from=github-us-all) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,601 | 72 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,183 | 138 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,184 | 139 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,567 | 123 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,050 | 111 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 823 | 76 |
@@ -35,10 +35,11 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,249 of 10,794</sub>
+<sub>The newest 1,248 of 10,795</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Relling** | Manufacturing Engineering, Intern | San Francisco, CA | 3 or 4 months | Jan 2 | [Apply ↗](https://coawp.com/go/c3ab8693-bbf0-4de6-a29a-267566885d1a?from=github-us-all) |
 | **Hormel Foods** | Live Production – Feedmill, Intern | Atwater, MN<br>Barron, WI<br><sub>+1 more</sub> | Summer 2027 | Jan 1 | [Apply ↗](https://coawp.com/go/ae2c039c-eae8-46dc-9366-df67da29a7be?from=github-us-all) |
 | **Mayo Clinic** | Graduate MSRF, Intern | Rochester, MN | Summer 2027<br><sub>12 months</sub> | Jan 1 | [Apply ↗](https://coawp.com/go/414635de-4dc0-44f7-8095-d6546579718a?from=github-us-all) |
 | **Clera** | Growth & Marketing, Intern | San Francisco, CA | — | Jan 1 | [Apply ↗](https://coawp.com/go/c8e037c0-e676-44f1-abe2-6ae1012ba024?from=github-us-all) |
@@ -950,10 +951,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Verkada** | Hardware Engineer, Co-op | San Mateo, CA | Summer 2027<br><sub>4 or 8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/93955ab6-8e7f-4e29-a25b-96b79c36f60b?from=github-us-all) |
 | **Cowboy Space** | Finance Manager, Intern | Kent, WA | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/66c1a2f4-2705-42cb-adca-ca78dadc2369?from=github-us-all) |
 | **Intuitive Surgical** | Brand and Content Strategy, Intern | Sunnyvale, CA | — | Dec 21 | [Apply ↗](https://coawp.com/go/d4e0398a-bb99-480f-8bc1-76bdf9de1440?from=github-us-all) |
-| **Airbnb** | Legal – Policy, Intern | United States | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/c3e44aaf-98a5-413b-aa2c-1a9984706412?from=github-us-all) |
-| **Vallourec** | Human Resources, Intern | Houston, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/60bc9833-0c7c-41d7-b9a6-33284f3a5887?from=github-us-all) |
 
-**[View 9,545 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,547 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
