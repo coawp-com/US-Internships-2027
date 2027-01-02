@@ -8,7 +8,7 @@ Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: 
 
 ## New this week
 
-<sub>The newest 5 of 536 added in the past 7 days</sub>
+<sub>The newest 5 of 537 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,599 | 72 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,599 | 73 |
 | [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,174 | 136 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,570 | 124 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,050 | 111 |
@@ -441,7 +441,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Rocket Companies** | Counterparty Risk Management, Intern | Detroit, MI | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/5325bb16-61c5-470a-85c9-1ff6bd585e84?from=github-us-all) |
 | **Ryan** | Complex Property Tax, Intern | Austin, TX | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/9458a4c3-4180-4d9f-9119-b930f86a123b?from=github-us-all) |
 | **S&P Global** | FCRS, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/8729427d-4d9f-420b-843e-f291a54d3b81?from=github-us-all) |
-| ↳ | Impact, Intern | Washington, DC | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/f3ffe14c-655e-4bb7-96f8-46fc36dbb194?from=github-us-all) |
+| ↳ | Impact, Intern | [Houston, TX](https://coawp.com/go/adc49601-ed42-4a4e-bdb5-d56862b70c28?from=github-us-all)<br>[Washington, DC](https://coawp.com/go/f3ffe14c-655e-4bb7-96f8-46fc36dbb194?from=github-us-all) | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/adc49601-ed42-4a4e-bdb5-d56862b70c28?from=github-us-all) |
 | ↳ | Product, Intern | Houston, TX | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/8765d9e5-f745-4554-8a88-536160520577?from=github-us-all) |
 | **Shaw Industries Group** | Corporate Tax, Intern | Dalton, GA | Spring 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/7323ad84-61a8-40c9-a0a7-369b1d357cfd?from=github-us-all) |
 | **Skidmore Owings & Merrill** | Architecture, Intern | New York City, NY | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/5e848fc6-ea34-4d0c-9c8e-3aab6384fd0c?from=github-us-all) |
@@ -951,7 +951,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Airbnb** | Legal – Policy, Intern | United States | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/c3e44aaf-98a5-413b-aa2c-1a9984706412?from=github-us-all) |
 | **Vallourec** | Human Resources, Intern | Houston, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/60bc9833-0c7c-41d7-b9a6-33284f3a5887?from=github-us-all) |
 | **Howmet Aerospace** | Facilities Engineer, Intern | La Porte, IN | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/9a7dd827-7eb8-47be-a623-2d6a23266e5c?from=github-us-all) |
-| **Kaon** | ML, Intern | San Francisco, CA | — | Dec 21 | [Apply ↗](https://coawp.com/go/0b4bd1bf-875a-456e-ac97-6357306632ec?from=github-us-all) |
 
 **[View 9,534 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
