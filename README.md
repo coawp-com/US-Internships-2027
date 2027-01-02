@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,816 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,811 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
-| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,605 | 76 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,172 | 136 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,588 | 129 |
+| [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,603 | 76 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,170 | 136 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,587 | 129 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,060 | 120 |
 | [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 821 | 75 |
 
@@ -35,7 +35,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 
 ## All roles
 
-<sub>The newest 1,248 of 10,816</sub>
+<sub>The newest 1,248 of 10,811</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -883,7 +883,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Lincoln Electric** | Technical Sales, Co-op | Houston, TX | Fall 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/0df7d813-b227-4ca4-a8ab-51f83bff4923?from=github-us-all) |
 | **Markel** | Surety Department, Intern | Austin, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/ef9c96d0-22ad-4af1-aab7-40f629d6d9da?from=github-us-all) |
 | **Medline** | Healthcare Customer Service, Intern | Dubuque, IA<br>University, FL<br><sub>Hybrid</sub> | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/9461dfab-2aa6-401e-ab48-ea2680603757?from=github-us-all) |
-| **Meijer** | Merchandising, Intern | Grand Rapids, MI<br><sub>Hybrid</sub> | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/12fa7a02-e38d-4921-84c2-e462effe4bd7?from=github-us-all) |
 | **Menasha Corporation** | Accounting, Intern | Neenah, WI | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/bea4822b-d662-4250-b784-c0e9ed1d34f0?from=github-us-all) |
 | **Moderna** | Global Safety Epidemiology – Infectious Rare Disease, Intern | Cambridge, MA<br>United States | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/aa814e79-b896-4cc6-9d37-36d0a4090abd?from=github-us-all) |
 | **Monolithic Power Systems** | CAD Admin, Intern | San Jose, CA<br>Kirkland, WA | — | Dec 21 | [Apply ↗](https://coawp.com/go/9a6aa2b5-3f37-4415-acdd-6e7b016fd906?from=github-us-all) |
@@ -949,8 +948,9 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Human Resources Recruiting, Intern | Pleasant Prairie, WI<br>Milwaukee, WI<br><sub>+3 more</sub> | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1acfd0bf-6481-4696-ad99-9f1ed4a3e7f4?from=github-us-all) |
 | ↳ | Sales Analyst, Intern | Pleasant Prairie, WI<br>Milwaukee, WI<br><sub>+3 more</sub> | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/d2035660-764c-485f-ae32-ecd866b5134e?from=github-us-all) |
 | ↳ | Supply Chain, Intern | Pleasant Prairie, WI<br>Milwaukee, WI<br><sub>+3 more</sub> | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/ef6bd4fb-dcc4-4462-8af6-093cf9b1f616?from=github-us-all) |
+| **Underwriters Laboratories** | Marketing – Fire Safety Research Institute, Intern | Columbia, MD | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/e7f05f06-109b-476a-b6ad-71286ab0b9e1?from=github-us-all) |
 
-**[View 9,568 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,563 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
