@@ -2,7 +2,7 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,780 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,783 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
@@ -26,16 +26,16 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,604 | 76 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,181 | 139 |
-| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,566 | 131 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,180 | 139 |
+| [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,569 | 131 |
 | [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,046 | 109 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 811 | 71 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 812 | 71 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,240 of 10,780</sub>
+<sub>The newest 1,240 of 10,783</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -697,7 +697,6 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Philips** | Regulatory Affairs, Co-op | San Diego, CA | Summer 2027<br><sub>3, 4, 5 or 6 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/cef8f817-77fa-4604-a37f-a12cc05bd3af?from=github-us-all) |
 | **Regeneron Pharmaceuticals** | MD – Human Genetics & Translational Research, Intern | Tarrytown, NY<br>Cambridge, MA | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/bdd0f6f8-603c-499f-a547-cc84e28242d2?from=github-us-all) |
 | **Sierra Nevada** | AI, Intern | Lone Tree, CO | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/a6cac6f9-6a1c-4fb3-8e4f-a431a570f1bb?from=github-us-all) |
-| **SPS Commerce** | Software Engineer, Intern | Minneapolis, MN<br><sub>Hybrid</sub> | 3 months | Dec 22 | [Apply ↗](https://coawp.com/go/67d40331-5572-488a-9863-7c4b15a5e68a?from=github-us-all) |
 | **STV** | Transportation Engineering, Intern | North Charleston, SC<br>Columbia, SC | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b06913d6-309d-4e3a-97af-16c7e8e83780?from=github-us-all) |
 | **T.D. Williamson** | Engineering, Intern | Tulsa, OK | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/326e4307-b249-426e-b1f2-b7d93b8c6fc5?from=github-us-all) |
 | **Takeda** | Engineering Services, Intern | Round Lake, IL | Summer 2027<br><sub>3 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/9c2a1b3a-6379-482b-af64-3bc045b1788a?from=github-us-all) |
@@ -951,8 +950,9 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Howmet Aerospace** | Human Resources, Intern | La Porte, IN | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/187722e4-fd3a-4ef9-a507-c98bdfe3b599?from=github-us-all) |
 | ↳ | Continuous Improvement, Intern | La Porte, IN | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/6127bc49-a802-4dbe-b72b-f2d9583dc856?from=github-us-all) |
 | **Element Biosciences** | Sales Operations, Intern | San Diego, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/2c94ac28-c23d-47de-857c-96eda5513ab5?from=github-us-all) |
+| **Lucid Motors** | AME – Logistics Engineering, Intern | Phoenix, AZ | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1dc9d2a1-be6b-4351-89fe-ba3f2e7df913?from=github-us-all) |
 
-**[View 9,540 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,543 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
