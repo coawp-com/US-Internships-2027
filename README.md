@@ -2,13 +2,13 @@
 
 # US Internships 2027
 
-Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,783 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 internships, co-ops and student jobs in the US, in every field. **10,788 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, San Francisco, Chicago, San Jose and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 545 added in the past 7 days</sub>
+<sub>The newest 5 of 546 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,16 +26,16 @@ New roles are added every day. Star this list to find it again, and so other stu
 | List | What it covers | Open roles | New this week |
 |:--|:--|--:|--:|
 | [Tech](https://github.com/coawp-com/US-Tech-Internships-2027) | Software, data, AI, IT, security, product and design | 2,604 | 76 |
-| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,180 | 139 |
+| [Engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) | Mechanical, electrical, civil, chemical and manufacturing | 3,183 | 139 |
 | [Business](https://github.com/coawp-com/US-Business-Internships-2027) | Operations, marketing, sales, consulting and HR | 2,569 | 131 |
-| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,046 | 109 |
-| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 812 | 71 |
+| [Finance](https://github.com/coawp-com/US-Finance-Internships-2027) | Banking, markets, investments, accounting and actuarial | 1,047 | 110 |
+| [Science & Health](https://github.com/coawp-com/US-Science-Health-Internships-2027) | Science, research and healthcare | 813 | 71 |
 
 For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-com/Canadian-Internships-2027).
 
 ## All roles
 
-<sub>The newest 1,240 of 10,783</sub>
+<sub>The newest 1,240 of 10,788</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -75,6 +75,7 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | ↳ | Summer Analyst – Private Wealth Management | [Houston, TX](https://coawp.com/go/443f4620-3264-433c-808e-d3045585f42a?from=github-us-all)<br>[New York City, NY](https://coawp.com/go/8101ae2e-c3f2-4da3-99da-5d81e01c7a4f?from=github-us-all)<br>[Atlanta, GA](https://coawp.com/go/83ad3677-0ca7-4275-987f-c259679971e0?from=github-us-all)<br>[Seattle, WA](https://coawp.com/go/d0de3c2d-731a-4495-be33-06d520926f42?from=github-us-all)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&company=goldman-sachs&q=%22Summer%20Analyst%20%E2%80%93%20Private%20Wealth%20Management%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/443f4620-3264-433c-808e-d3045585f42a?from=github-us-all) |
 | ↳ | Summer Analyst – Public Markets & Investing | Salt Lake City, UT | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/00f9ec30-b780-4417-bdc3-bf84df74dd53?from=github-us-all) |
 | ↳ | Summer Analyst – Quantitative Investing & Solutions | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/122a199c-1e54-468a-8409-d61df8225dff?from=github-us-all) |
+| **CIBC** | Global Leveraged Finance Summer Analyst | New York City, NY | Summer 2028 | Dec 31 | [Apply ↗](https://coawp.com/go/6987eb16-cc0f-4387-b6dd-07473f9c45ba?from=github-us-all) |
 | **Cintas** | First Aid and Safety, Intern | [Charlotte, NC](https://coawp.com/go/4e9aafd1-0fe4-4066-a9bf-fe36b2ec4b1f?from=github-us-all)<br>[Garner, NC](https://coawp.com/go/ce64de25-7663-41f0-8eee-1ece7528f1f6?from=github-us-all)<br>[Salt Lake City, UT](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-all)<br>[Dayton, OH](https://coawp.com/go/04c125ec-37d3-4744-a797-ca6bdeea1d64?from=github-us-all)<br><sub>[+6 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22First%20Aid%20and%20Safety%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 31 | [Apply ↗](https://coawp.com/go/4e9aafd1-0fe4-4066-a9bf-fe36b2ec4b1f?from=github-us-all) |
 | ↳ | Intern | [Harahan, LA](https://coawp.com/go/4f206888-ed7d-489a-bff9-d53fe4ec679e?from=github-us-all)<br>[Round Rock, TX](https://coawp.com/go/84f45e3e-e7d1-4775-968f-fd32185fb805?from=github-us-all)<br>[Pittsburgh, PA](https://coawp.com/go/8b186b04-d905-47b9-a719-e187f8ff4ba8?from=github-us-all)<br>[Indianapolis, IN](https://coawp.com/go/d6054311-f9d1-4967-b722-840ba95fbdcd?from=github-us-all)<br><sub>[+80 more postings](https://coawp.com/?near=5128581&radius=country&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-all)</sub> | — | Dec 31 | [Apply ↗](https://coawp.com/go/4f206888-ed7d-489a-bff9-d53fe4ec679e?from=github-us-all) |
 | **Huntington Bancshares** | Corporate and Investment Banking, Intern | Columbus, OH<br>New York City, NY<br><sub>+3 more</sub> | Summer 2028 | Dec 31 | [Apply ↗](https://coawp.com/go/2d4ab33b-248d-4386-9178-6a46b7a6b7d4?from=github-us-all) |
@@ -950,9 +951,8 @@ For roles in Canada, see [Canadian Internships 2027](https://github.com/coawp-co
 | **Howmet Aerospace** | Human Resources, Intern | La Porte, IN | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/187722e4-fd3a-4ef9-a507-c98bdfe3b599?from=github-us-all) |
 | ↳ | Continuous Improvement, Intern | La Porte, IN | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/6127bc49-a802-4dbe-b72b-f2d9583dc856?from=github-us-all) |
 | **Element Biosciences** | Sales Operations, Intern | San Diego, CA | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/2c94ac28-c23d-47de-857c-96eda5513ab5?from=github-us-all) |
-| **Lucid Motors** | AME – Logistics Engineering, Intern | Phoenix, AZ | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1dc9d2a1-be6b-4351-89fe-ba3f2e7df913?from=github-us-all) |
 
-**[View 9,543 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
+**[View 9,548 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&utm_source=github&utm_medium=readme&utm_campaign=us-all)**
 
 <p align="right"><sub><a href="#us-internships-2027">Back to top</a></sub></p>
 
